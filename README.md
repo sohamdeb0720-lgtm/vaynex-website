@@ -17,3 +17,4 @@ Cloudflare Pages is connected to this repository's `main` branch. New commits to
 Build command: leave blank  
 Build output directory: `/`  
 Framework preset: None
+
