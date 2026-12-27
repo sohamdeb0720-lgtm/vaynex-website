@@ -65,6 +65,7 @@ body.modal-open{overflow:hidden}
 .consultation-form .field input,.consultation-form .field select{background:#09070f;border:1px solid #ffffff20;color:white;padding:13px 14px;width:100%;font-size:12px;min-width:0}
 .consultation-form .field label{font-size:9px;letter-spacing:.08em;color:#c8bfd5}
 .consultation-form .field select option{background:#100d18}
+.date-shortcuts{display:flex;gap:7px;flex-wrap:wrap;margin-top:2px}.date-shortcuts button{border:1px solid #ffffff24;background:#ffffff08;color:#cfc3e4;padding:7px 11px;font-size:10px;cursor:pointer;transition:.2s}.date-shortcuts button:hover,.date-shortcuts button:focus-visible{border-color:#b99aff;background:#a78bfa18;color:#fff}.date-shortcuts button:focus-visible{outline:2px solid #a78bfa;outline-offset:2px}
 .consultation-submit,.consultation-note{grid-column:1/-1}
 .consultation-submit{cursor:pointer;justify-content:space-between}
 @media(max-width:680px){.hero-actions{align-items:flex-start;flex-direction:column;gap:17px}.consultation-form{grid-template-columns:1fr}.consultation-submit,.consultation-note{grid-column:auto}}
@@ -114,7 +115,7 @@ body.modal-open{overflow:hidden}
       <div class="field"><label for="consultName">YOUR NAME</label><input id="consultName" name="name" autocomplete="name" required placeholder="Name"></div>
       <div class="field"><label for="consultEmail">EMAIL ADDRESS</label><input id="consultEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
       <div class="field"><label for="consultBusiness">BUSINESS / BRAND</label><input id="consultBusiness" name="business" placeholder="Your brand"></div>
-      <div class="field"><label for="consultDate">PREFERRED DATE</label><input id="consultDate" name="date" type="date" required></div>
+      <div class="field"><label for="consultDate">PREFERRED DATE</label><input id="consultDate" name="date" type="date" required><div class="date-shortcuts" aria-label="Quick date choices"><button type="button" data-date-offset="0">Today</button><button type="button" data-date-offset="1">Tomorrow</button><button type="button" data-date-offset="2">In 2 days</button></div></div>
       <div class="field"><label for="consultTime">PREFERRED TIME (IST)</label><select id="consultTime" name="time" required><option value="">Choose a time</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option></select></div>
       <div class="field"><label for="consultTopic">WHAT WOULD YOU LIKE TO DISCUSS?</label><input id="consultTopic" name="topic" placeholder="Website, redesign, digital presence..."></div>
       <button class="btn consultation-submit" type="submit">Request my free consultation <span>↗</span></button>
@@ -153,6 +154,8 @@ consultationModal.querySelectorAll('[data-close-consultation]').forEach(el=>el.a
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!consultationModal.hidden)closeConsultation()});
 const consultDate=document.getElementById('consultDate');
 consultDate.min=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+function localDateValue(offset){const date=new Date();date.setHours(12,0,0,0);date.setDate(date.getDate()+offset);return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-')}
+document.querySelectorAll('[data-date-offset]').forEach(button=>button.addEventListener('click',()=>{consultDate.value=localDateValue(Number(button.dataset.dateOffset));consultDate.dispatchEvent(new Event('change',{bubbles:true}))}));
 document.getElementById('consultationForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const subject=encodeURIComponent('Free consultation request — '+d.get('name'));const body=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nBusiness: '+d.get('business')+'\nPreferred date: '+d.get('date')+'\nPreferred time (IST): '+d.get('time')+'\nTopic: '+d.get('topic')+'\n\nPlease confirm an available consultation time.');location.href='mailto:vaynex.online@gmail.com?subject='+subject+'&body='+body});
 
 const header=document.getElementById('header');const nav=document.getElementById('navlinks');const menu=document.getElementById('menu');const glow=document.getElementById('glow');const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
