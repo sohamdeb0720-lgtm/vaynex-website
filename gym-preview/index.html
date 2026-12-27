@@ -25,6 +25,28 @@ footer{background:#e2e4dc;padding:27px 0}.foot{display:flex;justify-content:spac
 html.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}html.js .reveal.visible{opacity:1;transform:none}
 @media(max-width:760px){.wrap{width:min(100% - 36px,1280px)}.announcement .wrap{gap:10px;font-size:7px}.nav{display:none}header{height:68px}.hero-grid{grid-template-columns:1fr;min-height:0}.hero-copy{padding:65px 0 25px}.hero h1{font-size:clamp(65px,18vw,90px)}.hero-visual{height:360px;margin:0 -18px}.hero-stamp{width:90px;height:90px;left:15px;bottom:20px}.manifesto{grid-template-columns:1fr;padding:75px 0;gap:25px}.section-top{display:block}.section-top p{margin-top:15px}.programs{padding-bottom:75px}.program-grid{grid-template-columns:1fr}.program img{height:280px}.feature{grid-template-columns:1fr;margin-bottom:75px}.feature-image{min-height:320px;height:320px}.feature-copy{padding:35px 25px}.schedule{padding-bottom:75px}.schedule-grid{grid-template-columns:1fr 1fr}.slot{padding:17px;min-height:130px}.plans{grid-template-columns:1fr}.membership{padding:75px 0}.plan{min-height:230px}.final-cta{padding:75px 0}.foot{flex-direction:column;align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{transition:none!important}}
+
+/* DARK CINEMATIC DIRECTION + LIVE AMBIENT BACKGROUND */
+:root{--paper:#090b0a;--white:#121613;--ink:#070908;--muted:#a0a99c;--line:#293129;--lime:#c8ff58}
+body{background:#090b0a;color:#f2f4ed;position:relative}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 12% 18%,#a6e83b12,transparent 32%),radial-gradient(ellipse at 85% 68%,#77a5a51a,transparent 34%),linear-gradient(125deg,#090b0a,#101510 48%,#080a09);background-size:150% 150%;animation:ambientDrift 18s ease-in-out infinite alternate}
+@keyframes ambientDrift{0%{background-position:0% 0%,100% 100%,0% 50%}100%{background-position:70% 55%,20% 30%,100% 50%}}
+.announcement{background:#111711;color:var(--lime);border-bottom:1px solid #283326}
+header{border-color:#293129}.brand{color:#f4f5ef}.brand i{color:var(--lime)}.nav{color:#d5dbd0}.nav-cta{background:var(--lime);color:#10140c}
+.hero{background:#070908;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 25% 45%,#b8f64b20,transparent 28%),radial-gradient(circle at 75% 55%,#718b8b22,transparent 30%);filter:blur(35px);animation:heroGlow 13s ease-in-out infinite alternate}
+@keyframes heroGlow{0%{transform:translate3d(-3%,1%,0) scale(.94)}100%{transform:translate3d(4%,-2%,0) scale(1.12)}}
+.hero-visual img{animation:slowPush 24s ease-in-out infinite alternate}
+@keyframes slowPush{from{transform:scale(1)}to{transform:scale(1.09)}}
+.ticker{background:#151d13;color:var(--lime);border-top:1px solid #2b3924;border-bottom:1px solid #2b3924}
+.manifesto h2{color:#f1f4eb}.manifesto h2 em{color:#a8ba91}.manifesto p,.section-top p{color:#a0a99c}
+.program{background:#121713;border:1px solid #283129}.program-meta{color:#a6b09f}.program h3{color:#f3f5ee}.program p{color:#a0a99c}
+.feature{background:#121713;border:1px solid #293329}.feature-copy h2{color:#f2f4ed}.feature-copy p{color:#a0a99c}.feature-list li{border-color:#303a30;color:#e2e8dc}.feature-list b{color:var(--lime)}
+.schedule-grid{border-color:#293329}.slot{border-color:#293329;background:#101511}.slot small,.slot p{color:#a0a99c}.slot h3{color:#f0f3e9}.slot.featured{background:#c8ff58;color:#10140c}.slot.featured small,.slot.featured h3,.slot.featured p{color:#26331a}
+.membership{background:#050706;border-top:1px solid #293329;border-bottom:1px solid #293329}.membership .section-top h2{color:#f2f4ed}.membership .section-top p{color:#a0a99c}.plan{background:#101511;border-color:#303a30}.plan small{color:#a4b099}.plan h3{color:#f2f4ed}.plan p{color:#a0a99c}.plan a{color:#e8f1df}.plan.highlight{background:var(--lime);color:#10140c}.plan.highlight h3,.plan.highlight a{color:#10140c}
+.final-cta h2{color:#f2f4ed}.final-cta h2 span{color:var(--lime)}.final-cta p{color:#a0a99c}
+footer{background:#101511;border-top:1px solid #293329}.foot{color:#a0a99c}.foot strong{color:#f2f4ed}.disclaimer{background:#080b09;color:#7f897b;border-top:1px solid #202820}
+@media(prefers-reduced-motion:reduce){body:before,.hero:before,.hero-visual img{animation:none!important}}
 </style>
 </head>
 <body>
