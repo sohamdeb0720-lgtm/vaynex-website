@@ -16,16 +16,18 @@ export async function onRequestPost({ request, env }) {
   const name = String(data.name || "").trim();
   const email = String(data.email || "").trim();
   const business = String(data.business || "").trim();
+  const phone = String(data.phone || "").trim();
   const date = String(data.date || "").trim();
   const time = String(data.time || "").trim();
   const topic = String(data.topic || "").trim();
   if (!name || name.length > 100) return json({ error: "Please enter a valid name." }, 400);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) return json({ error: "Please enter a valid email address." }, 400);
+  if (!/^\+?[0-9][0-9\s().-]{7,19}$/.test(phone) || phone.replace(/\D/g, "").length < 8 || phone.replace(/\D/g, "").length > 15) return json({ error: "Please enter a valid phone number, including your country code. +91 is preferred." }, 400);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return json({ error: "Please choose a valid preferred date." }, 400);
   if (!time || time.length > 30) return json({ error: "Please choose a preferred time." }, 400);
   if (business.length > 120 || topic.length > 500) return json({ error: "One of your answers is too long." }, 400);
   const rows = [
-    ["Name", name], ["Email", email], ["Business / brand", business || "Not provided"],
+    ["Name", name], ["Email", email], ["Phone number", phone], ["Business / brand", business || "Not provided"],
     ["Preferred date", date], ["Preferred time (IST)", time], ["Discussion topic", topic || "Not provided"]
   ];
   const tableRows = rows.map(([label, value]) => "<tr><td style=\"border-bottom:1px solid #eee\"><strong>" + escapeHtml(label) + "</strong></td><td style=\"border-bottom:1px solid #eee\">" + escapeHtml(value) + "</td></tr>").join("");
