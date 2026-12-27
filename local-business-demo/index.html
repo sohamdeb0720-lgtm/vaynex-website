@@ -40,4 +40,30 @@ footer{padding:30px 0;background:#171812;color:#aead9f;border-top:1px solid #fff
 <section class="visit" id="visit"><div class="wrap visit-grid"><div><span class="eyebrow">Your table is waiting</span><h2>Drop by.<br>Stay a while.</h2><p>Use this section to help customers find you, check opening hours and get in touch without searching through social posts.</p><a class="btn" href="mailto:hello@example.com?subject=Table%20enquiry">Make an enquiry ↗</a></div><div><p>We're a fictional café created to demonstrate how a local business website could look and work. Replace these sample details with the client's real information before launch.</p><div class="visit-details"><div><strong>Find us</strong><span>Sample address<br>Your city, India</span></div><div><strong>Opening hours</strong><span>Mon – Sun<br>8:00 AM – 8:00 PM</span></div><div><strong>Say hello</strong><span>hello@example.com<br>+91 00000 00000</span></div><div><strong>Follow along</strong><span>Instagram<br>@morrowhouse.example</span></div></div></div></div></section>
 <div class="demo-note">WEBSITE CONCEPT BY VAYNEX · SAMPLE BUSINESS, MENU, PRICES AND CONTACT DETAILS ARE ILLUSTRATIVE.</div>
 </main><footer><div class="wrap foot"><strong>morrow house</strong><span>Made for good moments.</span><span class="credit">A VAYNEX WEBSITE CONCEPT ↗</span></div></footer>
+
+<style>
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .motion-ready [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--delay,0ms)}
+ .motion-ready [data-reveal].is-visible{opacity:1;transform:translateY(0)}
+ .heroimg img,.hero>img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+ .hero:hover .heroimg img,.hero:hover>img{transform:scale(1.035)}
+ .tile,.property{overflow:hidden}
+ .tile img,.property img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+ .tile:hover img,.property:hover img{transform:scale(1.045)}
+ .btn,.cta,.navcta{transition:transform .25s ease,box-shadow .25s ease}
+ .btn:hover,.cta:hover,.navcta:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.14)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<script>
+(()=>{const start=()=>{
+ document.documentElement.classList.add('motion-ready');
+ const els=[...document.querySelectorAll('main section,.tile,.property,.price,.step,.visit-details>div')];
+ els.forEach((el,i)=>{el.setAttribute('data-reveal','');el.style.setProperty('--delay',(i%4)*80+'ms')});
+ if(!('IntersectionObserver'in window)){els.forEach(el=>el.classList.add('is-visible'));return}
+ const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+ els.forEach(el=>io.observe(el));
+};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start()})();
+</script>
 </body></html>
