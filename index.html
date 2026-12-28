@@ -266,6 +266,61 @@ main > section.content.section-away{
   }
 }
 </style>
+<style id="vaynex-mobile-refinement">
+/* Mobile-first refinements for compact screens and touch interaction. */
+@media (max-width:680px){
+  html{scroll-padding-top:72px}
+  body{overflow-x:hidden}
+  .wrap{width:calc(100% - 34px);max-width:100%}
+  header,header.scrolled{height:66px;padding-top:env(safe-area-inset-top)}
+  .nav{min-height:66px;align-items:center}
+  .navlinks{top:65px;left:0;right:0;padding:20px 22px 26px;background:rgba(12,10,18,.98);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+  .navlinks a{font-size:14px;padding:5px 0}
+  .menu{font-size:22px;color:#f5f0ff}
+  .hero{padding-top:112px}
+  .orb-stage{pointer-events:none;max-width:none}
+  section.content{scroll-margin-top:66px}
+  .section-top{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+  .section-top>p{max-width:100%}
+  .service-grid{grid-template-columns:1fr}
+  .service+.service{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .work-card,.work-card.small{width:100%}
+  .statement-inner{grid-template-columns:1fr}
+  .principles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .process{grid-template-columns:1fr 1fr;row-gap:22px}
+  .step:nth-child(odd){padding-left:0}
+  .step:nth-child(even){padding-left:16px}
+  .contact{padding:54px 0 48px}
+  .contact-box{padding:24px 18px}
+  .contact-grid{grid-template-columns:minmax(0,1fr);gap:25px}
+  .contact h2{font-size:clamp(39px,10.5vw,52px);overflow-wrap:normal}
+  .contact-copy{font-size:13px}
+  .contact-links a{font-size:11px}
+  .form{grid-template-columns:minmax(0,1fr);gap:14px}
+  .field.full,.form button,.form-note{grid-column:1}
+  .field input,.field select,.field textarea{min-height:46px;font-size:16px}
+  .field textarea{min-height:112px}
+  .form button{min-height:50px;width:100%}
+  .foot{align-items:flex-start;flex-direction:column}
+  .foot-links{display:flex;flex-wrap:wrap;row-gap:12px}
+  .faq-item summary{padding-right:36px}
+}
+@media (max-width:420px){
+  .wrap{width:calc(100% - 30px)}
+  .logo{font-size:18px}
+  .hero h1{font-size:clamp(43px,12.3vw,52px)}
+  .hero-actions{align-items:flex-start}
+  .principles{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .step,.step+.step,.step:nth-child(even){padding:18px 0 0;border-left:0;border-top:1px solid var(--line)}
+  .contact-box{padding:22px 15px}
+  .contact h2{font-size:clamp(37px,11vw,46px)}
+}
+@media (hover:none){
+  .service:hover,.work-card:hover{transform:none}
+  .navlinks a,.contact-links a,.faq-item summary{-webkit-tap-highlight-color:transparent}
+}
+</style>
 </head>
 <body>
 <div class="grain"></div><div class="cursor-glow" id="glow"></div>
