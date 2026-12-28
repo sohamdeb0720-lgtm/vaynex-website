@@ -2,6 +2,21 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08070d"><title>VAYNEX — Global Orb Background Preview</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#08070d;color:#f5f1fb;font-family:Arial,sans-serif;overflow-x:hidden}.orb-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.58}.orb-bg:before{content:"";position:absolute;width:70vw;height:70vw;max-width:900px;max-height:900px;left:50%;top:48%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(119,70,211,.20),rgba(72,40,129,.08) 44%,transparent 70%);filter:blur(36px)}#orb{position:absolute;width:min(100vw,1100px);height:min(100vh,950px);left:50%;top:50%;transform:translate(-50%,-50%)}.page{position:relative;z-index:1}.nav{height:82px;border-bottom:1px solid #ffffff18;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(22px,8vw,120px);background:#08070d44;backdrop-filter:blur(12px)}.brand{font-weight:800;letter-spacing:.18em;font-size:22px}.brand i{color:#a985ff;font-style:normal}.navlinks{display:flex;gap:30px;font-size:12px;color:#c7bfd5}.cta{border:1px solid #a987fa;background:#7e4de0;color:#fff;padding:13px 18px;font-weight:700;font-size:12px}.hero{min-height:calc(100svh - 82px);display:flex;align-items:center;padding:80px clamp(22px,8vw,120px);position:relative}.copy{max-width:660px}.eyebrow{color:#b89aff;letter-spacing:.25em;font-size:10px;font-weight:700}.hero h1{font-size:clamp(55px,8.5vw,112px);line-height:.93;letter-spacing:-.075em;margin:24px 0}.grad{background:linear-gradient(100deg,#f7f2ff,#b69aff 60%,#8754ef);background-clip:text;color:transparent}.hero p{max-width:500px;color:#b5adbf;line-height:1.9;font-size:15px}.actions{display:flex;gap:24px;align-items:center;margin-top:30px}.textlink{font-size:12px;color:#e5dafa;border-bottom:1px solid #8f6ed2;padding:12px 0}.section{min-height:75vh;padding:120px clamp(22px,8vw,120px);border-top:1px solid #ffffff13;background:linear-gradient(180deg,rgba(10,8,16,.25),rgba(10,8,16,.65))}.section h2{font-size:clamp(40px,6vw,72px);letter-spacing:-.06em;max-width:720px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid #ffffff24;background:#100d18a8;backdrop-filter:blur(8px);padding:26px;min-height:150px}.card b{display:block;margin-bottom:14px}.card span{font-size:13px;color:#aaa2b8;line-height:1.8}.note{position:fixed;z-index:5;right:18px;bottom:18px;background:#191323eF;border:1px solid #a987fa66;padding:12px 15px;color:#e7dcff;font-size:11px;letter-spacing:.04em;backdrop-filter:blur(12px)}.note strong{color:#c5aaff}@media(max-width:700px){.nav{height:68px}.navlinks{display:none}.hero{min-height:calc(100svh - 68px);padding-top:50px;padding-bottom:70px}.hero h1{font-size:clamp(52px,14vw,78px)}.hero p{font-size:14px}.orb-bg{opacity:.38}#orb{width:150vw;height:100vh;left:56%}.cards{grid-template-columns:1fr}.section{padding-top:85px;padding-bottom:85px}.note{left:12px;right:12px;bottom:12px;text-align:center}.cta{padding:11px 12px;font-size:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Preview-only: fixed global orb + gentle content reveal on scroll */
+.orb-bg{position:fixed!important;inset:0!important;z-index:0!important;pointer-events:none!important}
+#orb{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;left:0!important;top:0!important;transform:none!important}
+.page{position:relative;z-index:1}
+.nav{position:sticky;top:0;z-index:4}
+.reveal-on-scroll{opacity:0;transform:translate3d(0,18px,0);transition:opacity .9s cubic-bezier(.2,.65,.25,1),transform .9s cubic-bezier(.2,.65,.25,1);will-change:opacity,transform}
+.reveal-on-scroll.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.hero .copy{transition-delay:.08s}
+.section .eyebrow{transition-delay:.05s}
+.section h2{transition-delay:.12s}
+.section .cards,.section p{transition-delay:.2s}
+@media(max-width:700px){.orb-bg{opacity:.36}.reveal-on-scroll{transform:translate3d(0,12px,0);transition-duration:.75s}}
+@media(prefers-reduced-motion:reduce){.reveal-on-scroll{opacity:1;transform:none;transition:none;will-change:auto}}
+
 </style></head><body>
 <div class="orb-bg" aria-hidden="true"><canvas id="orb"></canvas></div>
 <div class="page"><header class="nav"><div class="brand">VAYN<i>E</i>X</div><nav class="navlinks"><span>Expertise</span><span>Portfolio</span><span>Approach</span><span>FAQ</span></nav><span class="cta">Start a project ↗</span></header>
@@ -31,4 +46,25 @@ try{
  function animate(){frame=requestAnimationFrame(animate);const t=clock.getElapsedTime();mesh.rotation.y=t*.17;mesh.rotation.x=Math.sin(t*.32)*.12;mesh.rotation.z=Math.sin(t*.2)*.08;ring.rotation.z=t*.08;renderer.render(scene,camera)}
  animate();
 }catch(e){canvas.style.display='none';}
-</script></body></html>
+</script>
+<script>
+(() => {
+ const nodes = document.querySelectorAll('.hero .copy, .section > .eyebrow, .section > h2, .section > .cards, .section > p');
+ nodes.forEach(node => node.classList.add('reveal-on-scroll'));
+ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+   nodes.forEach(node => node.classList.add('is-visible'));
+   return;
+ }
+ const observer = new IntersectionObserver(entries => {
+   entries.forEach(entry => {
+     if (entry.isIntersecting) {
+       entry.target.classList.add('is-visible');
+       observer.unobserve(entry.target);
+     }
+   });
+ }, { threshold: 0.12, rootMargin: '0px 0px -7% 0px' });
+ nodes.forEach(node => observer.observe(node));
+})();
+</script>
+
+</body></html>
