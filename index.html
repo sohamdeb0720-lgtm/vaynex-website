@@ -215,35 +215,48 @@ button, input, select, textarea { max-width: 100%; }
 <style id="nav-cta-modern">
 .nav-cta{
   position:relative;isolation:isolate;overflow:hidden;
-  display:inline-flex;align-items:center;justify-content:center;gap:20px;
-  min-height:54px;padding:0 17px 0 22px;
-  border:1px solid rgba(210,190,255,.58);border-radius:10px;
-  color:#fff;background:linear-gradient(128deg,#9865f4 0%,#7848dc 52%,#5c35b8 100%);
-  box-shadow:0 8px 26px rgba(112,66,210,.24),inset 0 1px 0 rgba(255,255,255,.24);
+  display:inline-flex;align-items:center;justify-content:center;gap:17px;
+  min-height:54px;padding:0 19px 0 23px;
+  border:1px solid rgba(255,255,255,.46);border-radius:999px;
+  color:#fff;background:
+    radial-gradient(120% 160% at 12% -35%,rgba(255,255,255,.40),transparent 54%),
+    radial-gradient(90% 130% at 95% 115%,rgba(157,104,255,.42),transparent 58%),
+    linear-gradient(135deg,rgba(255,255,255,.17),rgba(174,140,255,.10) 48%,rgba(255,255,255,.07));
+  -webkit-backdrop-filter:blur(24px) saturate(175%);
+  backdrop-filter:blur(24px) saturate(175%);
+  box-shadow:0 10px 30px rgba(0,0,0,.22),0 2px 12px rgba(163,119,255,.12),inset 0 1px 1px rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.10);
   font:700 12px/1 Manrope,sans-serif;letter-spacing:.015em;
   cursor:pointer;transform:translateY(0);
-  transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s ease,border-color .28s ease,filter .28s ease;
+  transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s ease,border-color .32s ease,background .32s ease;
 }
 .nav-cta::before{
-  content:"";position:absolute;z-index:-1;inset:0;
-  background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.16) 48%,transparent 76%);
-  transform:translateX(-120%);transition:transform .65s cubic-bezier(.2,.7,.2,1);
+  content:"";position:absolute;z-index:-1;inset:-2px;border-radius:inherit;
+  background:linear-gradient(112deg,transparent 13%,rgba(255,255,255,.08) 28%,rgba(197,166,255,.22) 43%,rgba(255,255,255,.30) 50%,rgba(126,193,255,.16) 57%,transparent 76%);
+  transform:translateX(-125%);transition:transform .85s cubic-bezier(.2,.7,.2,1);
 }
-.nav-cta-label{position:relative;z-index:1;white-space:nowrap}
+.nav-cta::after{
+  content:"";position:absolute;pointer-events:none;inset:1px;border-radius:inherit;
+  border:1px solid rgba(255,255,255,.13);opacity:.8;
+}
+.nav-cta-label{position:relative;z-index:1;white-space:nowrap;text-shadow:0 1px 8px rgba(255,255,255,.12)}
 .nav-cta-arrow{
   position:relative;z-index:1;display:grid;place-items:center;
-  width:29px;height:29px;border:1px solid rgba(255,255,255,.25);
-  border-radius:8px;background:rgba(27,13,62,.18);
-  color:#fff;font:500 18px/1 Manrope,sans-serif;
-  transition:transform .28s ease,background .28s ease,border-color .28s ease;
+  width:29px;height:29px;border:1px solid rgba(255,255,255,.24);
+  border-radius:50%;background:rgba(255,255,255,.11);
+  color:#fff;font:500 17px/1 Manrope,sans-serif;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 2px 8px rgba(0,0,0,.08);
+  transition:transform .32s ease,background .32s ease,border-color .32s ease;
 }
 .nav-cta:hover{
-  transform:translateY(-2px);border-color:rgba(231,218,255,.9);
-  box-shadow:0 13px 34px rgba(126,77,230,.38),inset 0 1px 0 rgba(255,255,255,.3);
-  filter:saturate(1.08);
+  transform:translateY(-2px);border-color:rgba(255,255,255,.72);
+  background:
+    radial-gradient(120% 160% at 12% -35%,rgba(255,255,255,.48),transparent 54%),
+    radial-gradient(90% 130% at 95% 115%,rgba(157,104,255,.52),transparent 58%),
+    linear-gradient(135deg,rgba(255,255,255,.22),rgba(174,140,255,.15) 48%,rgba(255,255,255,.10));
+  box-shadow:0 14px 36px rgba(0,0,0,.25),0 5px 24px rgba(151,104,255,.24),inset 0 1px 1px rgba(255,255,255,.68),inset 0 -1px 0 rgba(255,255,255,.14);
 }
-.nav-cta:hover::before{transform:translateX(120%)}
-.nav-cta:hover .nav-cta-arrow{transform:translate(2px,-2px);background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.48)}
+.nav-cta:hover::before{transform:translateX(125%)}
+.nav-cta:hover .nav-cta-arrow{transform:translate(2px,-2px);background:rgba(255,255,255,.20);border-color:rgba(255,255,255,.48)}
 .nav-cta:active{transform:translateY(0) scale(.985)}
 .nav-cta:focus-visible{outline:2px solid #d7c2ff;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){.nav-cta,.nav-cta::before,.nav-cta-arrow{transition:none!important}}
