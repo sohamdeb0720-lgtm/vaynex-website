@@ -118,6 +118,47 @@ html,body{background:#08070d!important}
  .card{padding:23px 4px 26px!important}
  .card:before{left:-16px;right:-16px;filter:blur(20px);opacity:.62}
 }
+\n
+/* Highlight the words themselves — no glow circles, cards or pill around them */
+.card{
+ border:0!important;
+ border-top:1px solid rgba(190,157,255,.16)!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ padding:26px 4px 28px!important;
+}
+.card:before{display:none!important;content:none!important}
+.card b{
+ color:#f5efff!important;
+ text-shadow:0 0 9px rgba(190,157,255,.30),0 0 22px rgba(139,92,246,.18)!important;
+}
+.card span{
+ color:#c8bfd7!important;
+ text-shadow:0 0 14px rgba(166,132,235,.12)!important;
+}
+.card:hover b{color:#fff!important;text-shadow:0 0 10px rgba(205,181,255,.55),0 0 28px rgba(139,92,246,.34)!important}
+.cta{
+ display:inline-flex!important;
+ align-items:center;
+ gap:12px;
+ border:0!important;
+ border-radius:0!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ color:#f5efff!important;
+ text-shadow:0 0 9px rgba(198,169,255,.55),0 0 24px rgba(139,92,246,.36)!important;
+ padding:12px 2px!important;
+ transition:color .35s ease,text-shadow .35s ease,transform .35s ease!important;
+}
+.cta:hover{
+ transform:translateY(-2px);
+ color:#fff!important;
+ text-shadow:0 0 12px rgba(215,195,255,.85),0 0 32px rgba(151,104,255,.62)!important;
+}
+@media(max-width:700px){
+ .card{padding:22px 2px 25px!important}
+ .nav .cta{padding:10px 2px!important;font-size:11px!important}
+}
 \n</style></head><body>
 <div class="orb-bg" aria-hidden="true"><canvas id="orb"></canvas></div>
 <div class="page"><header class="nav"><div class="brand">VAYN<i>E</i>X</div><nav class="navlinks"><span>Expertise</span><span>Portfolio</span><span>Approach</span><span>FAQ</span></nav><span class="cta">Start a project ↗</span></header>
