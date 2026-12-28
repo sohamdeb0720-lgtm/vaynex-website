@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08070d"><title>VAYNEX — Global Orb Background Preview</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#08070d;color:#f5f1fb;font-family:Arial,sans-serif;overflow-x:hidden}.orb-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.58}.orb-bg:before{content:"";position:absolute;width:70vw;height:70vw;max-width:900px;max-height:900px;left:50%;top:48%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(119,70,211,.20),rgba(72,40,129,.08) 44%,transparent 70%);filter:blur(36px)}#orb{position:absolute;width:min(100vw,1100px);height:min(100vh,950px);left:50%;top:50%;transform:translate(-50%,-50%)}.page{position:relative;z-index:1}.nav{height:82px;border-bottom:1px solid #ffffff18;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(22px,8vw,120px);background:#08070d44;backdrop-filter:blur(12px)}.brand{font-weight:800;letter-spacing:.18em;font-size:22px}.brand i{color:#a985ff;font-style:normal}.navlinks{display:flex;gap:30px;font-size:12px;color:#c7bfd5}.cta{border:1px solid #a987fa;background:#7e4de0;color:#fff;padding:13px 18px;font-weight:700;font-size:12px}.hero{min-height:calc(100svh - 82px);display:flex;align-items:center;padding:80px clamp(22px,8vw,120px);position:relative}.copy{max-width:660px}.eyebrow{color:#b89aff;letter-spacing:.25em;font-size:10px;font-weight:700}.hero h1{font-size:clamp(55px,8.5vw,112px);line-height:.93;letter-spacing:-.075em;margin:24px 0}.grad{background:linear-gradient(100deg,#f7f2ff,#b69aff 60%,#8754ef);background-clip:text;color:transparent}.hero p{max-width:500px;color:#b5adbf;line-height:1.9;font-size:15px}.actions{display:flex;gap:24px;align-items:center;margin-top:30px}.textlink{font-size:12px;color:#e5dafa;border-bottom:1px solid #8f6ed2;padding:12px 0}.section{min-height:75vh;padding:120px clamp(22px,8vw,120px);border-top:1px solid #ffffff13;background:linear-gradient(180deg,rgba(10,8,16,.25),rgba(10,8,16,.65))}.section h2{font-size:clamp(40px,6vw,72px);letter-spacing:-.06em;max-width:720px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid #ffffff24;background:#100d18a8;backdrop-filter:blur(8px);padding:26px;min-height:150px}.card b{display:block;margin-bottom:14px}.card span{font-size:13px;color:#aaa2b8;line-height:1.8}.note{position:fixed;z-index:5;right:18px;bottom:18px;background:#191323eF;border:1px solid #a987fa66;padding:12px 15px;color:#e7dcff;font-size:11px;letter-spacing:.04em;backdrop-filter:blur(12px)}.note strong{color:#c5aaff}@media(max-width:700px){.nav{height:68px}.navlinks{display:none}.hero{min-height:calc(100svh - 68px);padding-top:50px;padding-bottom:70px}.hero h1{font-size:clamp(52px,14vw,78px)}.hero p{font-size:14px}.orb-bg{opacity:.38}#orb{width:150vw;height:100vh;left:56%}.cards{grid-template-columns:1fr}.section{padding-top:85px;padding-bottom:85px}.note{left:12px;right:12px;bottom:12px;text-align:center}.cta{padding:11px 12px;font-size:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="orb-bg" aria-hidden="true"><canvas id="orb"></canvas></div>
+<div class="page"><header class="nav"><div class="brand">VAYN<i>E</i>X</div><nav class="navlinks"><span>Expertise</span><span>Portfolio</span><span>Approach</span><span>FAQ</span></nav><span class="cta">Start a project ↗</span></header>
+<section class="hero"><div class="copy"><div class="eyebrow">GLOBAL ORB BACKGROUND · PREVIEW</div><h1>Independent by nature.<br><span class="grad">Designed with intent.</span></h1><p>A preview of the VAYNEX animated sphere used as a consistent, atmospheric background across the website. Content remains readable above the visual.</p><div class="actions"><span class="cta">Explore the work ↗</span><span class="textlink">Discover our approach ↓</span></div></div></section>
+<section class="section"><div class="eyebrow">01 / EXPERTISE</div><h2>Built with intent. Made to matter.</h2><div class="cards"><div class="card"><b>Website design</b><span>Distinctive digital experiences for ambitious businesses.</span></div><div class="card"><b>Website redesign</b><span>Sharper, more considered experiences across every screen.</span></div><div class="card"><b>Landing pages</b><span>Focused journeys that make it easy to take action.</span></div></div></section>
+<section class="section"><div class="eyebrow">02 / APPROACH</div><h2>One visual identity. Every page.</h2><p style="color:#aaa2b8;max-width:600px;line-height:1.9">The orb stays behind the content while each section scrolls naturally over it. On mobile it scales down and dims to keep text, links and buttons clear.</p></section>
+</div><div class="note"><strong>PREVIEW ONLY</strong> · Not applied to the live website</div>
+<script type="module">
+const canvas=document.getElementById('orb');
+try{
+ const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
+ const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});
+ renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
+ renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);
+ renderer.outputColorSpace=THREE.SRGBColorSpace;
+ const scene=new THREE.Scene();
+ const camera=new THREE.PerspectiveCamera(34,canvas.clientWidth/canvas.clientHeight,.1,100);camera.position.z=5.2;
+ const geometry=new THREE.SphereGeometry(1.58,112,112);
+ const material=new THREE.MeshPhysicalMaterial({color:0x8e63e8,metalness:.82,roughness:.17,clearcoat:1,clearcoatRoughness:.08,iridescence:.75,iridescenceIOR:1.5,iridescenceThicknessRange:[100,650]});
+ const mesh=new THREE.Mesh(geometry,material);mesh.scale.set(1.02,.94,1);scene.add(mesh);
+ const light=(color,intensity,x,y,z)=>{const l=new THREE.PointLight(color,intensity,12);l.position.set(x,y,z);scene.add(l)};
+ scene.add(new THREE.AmbientLight(0x8877bb,1.15));light(0xe7d7ff,120,-3,3,4);light(0x8b4cff,150,3,-1,2);light(0xffffff,65,0,4,-2);
+ const ring=new THREE.Mesh(new THREE.TorusGeometry(1.95,.006,8,180),new THREE.MeshBasicMaterial({color:0xb69aff,transparent:true,opacity:.35}));ring.rotation.x=1.12;ring.rotation.y=-.28;scene.add(ring);
+ const clock=new THREE.Clock();let frame=0;
+ function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+ new ResizeObserver(resize).observe(canvas);
+ function animate(){frame=requestAnimationFrame(animate);const t=clock.getElapsedTime();mesh.rotation.y=t*.17;mesh.rotation.x=Math.sin(t*.32)*.12;mesh.rotation.z=Math.sin(t*.2)*.08;ring.rotation.z=t*.08;renderer.render(scene,camera)}
+ animate();
+}catch(e){canvas.style.display='none';}
+</script></body></html>
