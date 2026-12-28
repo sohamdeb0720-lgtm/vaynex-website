@@ -77,10 +77,84 @@ a:focus-visible{outline:2px solid var(--gold, var(--lime));outline-offset:4px}
 .visit .btn{white-space:nowrap}
 @media(max-width:760px){.editorial{padding:75px 0}.bridal-grid,.craft{grid-template-columns:1fr}.bridal-main,.bridal-side{min-height:390px}.craft{padding:70px 0;gap:30px}.craft-visual{height:370px}.craft-steps{grid-template-columns:1fr;gap:12px}.visit{grid-template-columns:1fr;padding:45px 28px;margin-bottom:70px}.visit .btn{justify-self:start}}
 
-</style></head><body><div class="announcement">A legacy of craft · A celebration of Indian adornment</div><header class="wrap nav"><nav class="navlinks"><a href="#collections">Collections</a><a href="#story">Our story</a></nav><a class="brand" href="#">TAARĀ<span>.</span></a><div class="navright">Enquire ↗</div></header>
+
+/* Full jewellery catalogue and deliberate editorial motion */
+.catalogue{padding:100px 0 115px;border-top:1px solid var(--line)}
+.catalogue-intro{max-width:690px;margin:0 auto 42px;text-align:center}
+.catalogue-intro h2{font:500 clamp(42px,5vw,64px)/1.08 'Playfair Display';margin:15px 0}
+.catalogue-intro p{font-size:12px;line-height:2;color:var(--muted)}
+.catalogue-filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 0 38px}
+.catalogue-filters button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:12px 19px;font:inherit;font-size:9px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;transition:background  .45s ease,color .45s ease,border-color .45s ease}
+.catalogue-filters button[aria-pressed="true"],.catalogue-filters button:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.catalogue-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}
+.catalogue-card{background:#f0e5d6;overflow:hidden}
+.catalogue-card[hidden]{display:none}
+.catalogue-card .catalogue-image{height:360px;overflow:hidden;background:#e8d8c0}
+.catalogue-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.catalogue-card:hover img{transform:scale(1.045)}
+.catalogue-info{padding:18px 19px 20px}
+.catalogue-meta{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.catalogue-info h3{font:500 23px 'Playfair Display';margin:8px 0}
+.catalogue-info p{font-size:10px;line-height:1.8;color:var(--muted);margin:0 0 15px}
+.catalogue-link{display:inline-block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:6px}
+.catalogue-note{text-align:center;font-size:10px;line-height:1.8;color:var(--muted);margin:30px auto 0;max-width:560px}
+html.js .slow-reveal{opacity:0;transform:translateY(34px);transition:opacity 1.65s cubic-bezier(.2,.7,.2,1),transform 1.65s cubic-bezier(.2,.7,.2,1)}
+html.js .slow-reveal.is-visible{opacity:1;transform:translateY(0)}
+html.js .catalogue-card.slow-reveal:nth-child(3n+2){transition-delay:.18s}
+html.js .catalogue-card.slow-reveal:nth-child(3n){transition-delay:.34s}
+html.js .catalogue-filters.slow-reveal{transition-delay:.12s}
+html.js .catalogue-card.is-filtered-out{display:none}
+html.js .catalogue-card.is-filtered-in{display:block}
+@media(max-width:900px){.catalogue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.catalogue-card .catalogue-image{height:310px}}
+@media(max-width:560px){.catalogue{padding:75px 0}.catalogue-grid{gap:14px 10px}.catalogue-card .catalogue-image{height:220px}.catalogue-info{padding:13px}.catalogue-info h3{font-size:18px}.catalogue-info p{font-size:9px}.catalogue-filters{gap:7px}.catalogue-filters button{padding:10px 12px;font-size:8px}}
+
+</style></head><body><div class="announcement">A legacy of craft · A celebration of Indian adornment</div><header class="wrap nav"><nav class="navlinks"><a href="#collections">Collections</a><a href="#catalogue">Catalogue</a><a href="#story">Our story</a></nav><a class="brand" href="#">TAARĀ<span>.</span></a><div class="navright">Enquire ↗</div></header>
 <main><section class="wrap hero"><div><div class="eyebrow">INDIAN FINE JEWELLERY · ROOTED IN HERITAGE</div><h1>Jewels with<br>a heritage.</h1><p>Inspired by the artistry of Indian adornment, discover timeless pieces for celebrations, milestones and everyday elegance. A contemporary showcase for jewellery houses with a story to tell.</p><a class="btn" href="#collections">Explore the collection ↗</a></div><div class="hero-art"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1400&q=85" alt="Elegant gold jewellery editorial still life"><div class="hero-stamp">Tradition, treasured anew.</div></div></section>
 <section class="intro reveal"><div class="eyebrow">THE ART OF INDIAN ADORNMENT</div><h2>Heritage in every detail.</h2><p>From the grandeur of bridal occasions to the quiet beauty of everyday gold, this concept brings traditional sensibility into a graceful digital experience.</p></section>
 <section class="wrap collections" id="collections"><div class="sectionhead"><div><div class="eyebrow">DISCOVER THE COLLECTION</div><h2>For every occasion.</h2></div><a href="#contact">View all pieces ↗</a></div><div class="products"><article class="product reveal reveal-delay-1"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85" alt="Gold ring"><div class="productinfo"><div><h3>The Aabha Ring</h3><p>Classic setting · Rings</p></div><span class="price">Explore</span></div></article><article class="product"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85" alt="Minimal gold necklace"><div class="productinfo"><div><h3>Meher Pendant</h3><p>Heritage-inspired · Necklaces</p></div><span class="price">Explore</span></div></article><article class="product"><img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=900&q=85" alt="Gold earrings"><div class="productinfo"><div><h3>Jhumka Edit</h3><p>Traditional forms · Earrings</p></div><span class="price">Explore</span></div></article></div></section>
+
+<section class="wrap catalogue" id="catalogue">
+  <div class="catalogue-intro slow-reveal">
+    <div class="eyebrow">THE TAARĀ JEWELLERY CATALOGUE</div>
+    <h2>Find the piece that feels like you.</h2>
+    <p>Explore a considered edit of rings, necklaces, earrings and occasion jewellery. Each design is presented with room to appreciate its form, finish and inspiration.</p>
+  </div>
+  <div class="catalogue-filters slow-reveal" role="group" aria-label="Filter jewellery catalogue">
+    <button type="button" data-filter="all" aria-pressed="true">All pieces</button>
+    <button type="button" data-filter="rings" aria-pressed="false">Rings</button>
+    <button type="button" data-filter="necklaces" aria-pressed="false">Necklaces</button>
+    <button type="button" data-filter="earrings" aria-pressed="false">Earrings</button>
+    <button type="button" data-filter="bridal" aria-pressed="false">Bridal edit</button>
+  </div>
+  <div class="catalogue-grid">
+    <article class="catalogue-card slow-reveal" data-category="rings">
+      <div class="catalogue-image"><img loading="lazy" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85" alt="Gold statement ring"></div>
+      <div class="catalogue-info"><div class="catalogue-meta">Rings · Signature</div><h3>Aabha Statement Ring</h3><p>A graceful centrepiece inspired by the warmth of traditional goldwork.</p><a class="catalogue-link" href="mailto:hello@example.com?subject=Enquiry%20about%20Aabha%20Statement%20Ring">Enquire about this piece ↗</a></div>
+    </article>
+    <article class="catalogue-card slow-reveal" data-category="necklaces bridal">
+      <div class="catalogue-image"><img loading="lazy" src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85" alt="Layered gold necklace"></div>
+      <div class="catalogue-info"><div class="catalogue-meta">Necklaces · Bridal</div><h3>Meher Heritage Necklace</h3><p>A statement silhouette for celebrations, ceremonies and treasured occasions.</p><a class="catalogue-link" href="mailto:hello@example.com?subject=Enquiry%20about%20Meher%20Heritage%20Necklace">Enquire about this piece ↗</a></div>
+    </article>
+    <article class="catalogue-card slow-reveal" data-category="earrings">
+      <div class="catalogue-image"><img loading="lazy" src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=900&q=85" alt="Traditional gold earrings"></div>
+      <div class="catalogue-info"><div class="catalogue-meta">Earrings · Heritage</div><h3>Jhumka Heirloom Pair</h3><p>Traditional inspiration shaped into an elegant finishing touch.</p><a class="catalogue-link" href="mailto:hello@example.com?subject=Enquiry%20about%20Jhumka%20Heirloom%20Pair">Enquire about this piece ↗</a></div>
+    </article>
+    <article class="catalogue-card slow-reveal" data-category="rings bridal">
+      <div class="catalogue-image"><img loading="lazy" src="https://images.unsplash.com/photo-1603561596112-0a132b757442?auto=format&fit=crop&w=900&q=85" alt="Elegant gemstone ring"></div>
+      <div class="catalogue-info"><div class="catalogue-meta">Rings · Occasion</div><h3 Noor Gemstone Ring</h3><p>A delicate play of colour and light for a meaningful gift or milestone.</p><a class="catalogue-link" href="mailto:hello@example.com?subject=Enquiry%20about%20Noor%20Gemstone%20Ring">Enquire about this piece ↗</a></div>
+    </article>
+    <article class="catalogue-card slow-reveal" data-category="necklaces">
+      <div class="catalogue-image"><img loading="lazy" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85" alt="Fine gold pendant necklace"></div>
+      <div class="catalogue-info"><div class="catalogue-meta">Necklaces · Everyday</div><h3>Saanjh Pendant</h3><p>An understated design made to move effortlessly from day to evening.</p><a class="catalogue-link" href="mailto:hello@example.com?subject=Enquiry%20about%20Saanjh%20Pendant">Enquire about this piece ↗</a></div>
+    </article>
+    <article class="catalogue-card slow-reveal" data-category="earrings bridal">
+      <div class="catalogue-image"><img loading="lazy" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85" alt="Ornate gold occasion jewellery"></div>
+      <div class="catalogue-info"><div class="catalogue-meta">Earrings · Bridal edit</div><h3>Rajwada Celebration Set</h3><p>A festive-inspired pairing imagined for the moments worth remembering.</p><a class="catalogue-link" href="mailto:hello@example.com?subject=Enquiry%20about%20Rajwada%20Celebration%20Set">Enquire about this piece ↗</a></div>
+    </article>
+  </div>
+  <p class="catalogue-note">This is a concept catalogue. Designs, names and imagery are illustrative; availability, materials and pricing can be tailored for the jewellery house.</p>
+</section>
+
 <section class="wrap story reveal" id="story"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1200&q=85" alt="Jewellery craftsmanship detail"><div class="storycopy"><div class="eyebrow">CRAFT, CULTURE & CELEBRATION</div><h2>Made for moments<br>that matter.</h2><p>Indian jewellery is woven into stories of family, celebration and personal expression. This concept gives jewellers a graceful place to present collections, bridal designs and bespoke enquiries.</p><a class="btn" href="#contact">Discover our approach ↗</a></div></section>
 
 <section class="wrap editorial reveal" id="bridal"><div class="editorial-head"><div class="eyebrow">THE CELEBRATION EDIT</div><h2>For the beginning of forever.</h2><p>From intimate ceremonies to grand celebrations, explore statement pieces designed to become part of a family's story. A dedicated bridal edit gives every occasion its own place to shine.</p></div><div class="bridal-grid"><article class="bridal-main"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1300&q=85" alt="Traditional gold bridal jewellery"><div class="bridal-caption"><small>THE BRIDAL COLLECTION</small><h3>Made for your once-in-a-lifetime.</h3></div></article><article class="bridal-side"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85" alt="Gold jewellery detail"><div class="bridal-caption"><small>FESTIVE & OCCASION</small><h3>Little details. Lasting memories.</h3></div></article></div></section>
@@ -88,4 +162,23 @@ a:focus-visible{outline:2px solid var(--gold, var(--lime));outline-offset:4px}
 <section class="wrap visit reveal"><div><div class="eyebrow">A PERSONAL JEWELLERY EXPERIENCE</div><h2>Some choices deserve a closer look.</h2><p>Invite customers to arrange a private viewing, discuss a custom design or get help choosing a meaningful gift. A simple appointment journey can turn browsing into a personal conversation.</p></div><a class="btn" href="#contact">Arrange a consultation ↗</a></section>
 
 <section class="promise reveal"><div class="eyebrow">A MORE PERSONAL EXPERIENCE</div><h2>A familiar way to explore, made for today.</h2><div class="wrap promises"><div><strong>Bridal & occasion</strong><p>Showcase wedding, festive and occasion collections with beautiful photography.</p></div><div><strong>Personal enquiries</strong><p>Invite customers to enquire about designs, custom work and appointments.</p></div><div><strong>Easy on every screen</strong><p>Clear navigation and readable details for customers browsing on phone or desktop.</p></div></div></section>
-<section class="cta reveal" id="contact"><div class="eyebrow">FOR THE MOMENTS YOU TREASURE</div><h2>A tradition worth passing on.</h2><p>Present your jewellery house with the warmth, detail and dignity it deserves.</p><a class="btn" href="mailto:hello@example.com?subject=Jewellery%20enquiry">Make an enquiry ↗</a></section></main><footer class="wrap"><span>TAARĀ · Indian Fine Jewellery Concept</span><span>Designed by VAYNEX</span></footer><div class="concept">Independent website concept by VAYNEX. TAARĀ is a fictional Indian-inspired jewellery brand; product names and details are illustrative.</div><script>document.documentElement.classList.add("js");const revealItems=document.querySelectorAll(".reveal");if("IntersectionObserver" in window){const observer=new IntersectionObserver((entries)=>{entries.forEach((entry)=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target)}})},{threshold:.12,rootMargin:"0px 0px -35px 0px"});revealItems.forEach((item)=>observer.observe(item))}else{revealItems.forEach((item)=>item.classList.add("is-visible"))}</script></body></html>
+<section class="cta reveal" id="contact"><div class="eyebrow">FOR THE MOMENTS YOU TREASURE</div><h2>A tradition worth passing on.</h2><p>Present your jewellery house with the warmth, detail and dignity it deserves.</p><a class="btn" href="mailto:hello@example.com?subject=Jewellery%20enquiry">Make an enquiry ↗</a></section></main><footer class="wrap"><span>TAARĀ · Indian Fine Jewellery Concept</span><span>Designed by VAYNEX</span></footer><div class="concept">Independent website concept by VAYNEX. TAARĀ is a fictional Indian-inspired jewellery brand; product names and details are illustrative.</div><script>
+document.documentElement.classList.add("js");
+const revealItems=document.querySelectorAll(".reveal,.slow-reveal");
+if("IntersectionObserver" in window){
+ const observer=new IntersectionObserver((entries)=>{entries.forEach((entry)=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target)}})},{threshold:.10,rootMargin:"0px 0px -45px 0px"});
+ revealItems.forEach((item)=>observer.observe(item));
+}else{revealItems.forEach((item)=>item.classList.add("is-visible"))}
+const filterButtons=document.querySelectorAll(".catalogue-filters [data-filter]");
+const catalogueCards=document.querySelectorAll(".catalogue-card");
+filterButtons.forEach((button)=>button.addEventListener("click",()=>{
+ const selected=button.dataset.filter;
+ filterButtons.forEach((item)=>item.setAttribute("aria-pressed",String(item===button)));
+ catalogueCards.forEach((card)=>{
+  const categories=card.dataset.category.split(" ");
+  const show=selected==="all"||categories.includes(selected);
+  card.hidden=!show;
+  if(show){card.classList.remove("is-visible");requestAnimationFrame(()=>requestAnimationFrame(()=>card.classList.add("is-visible")))}
+ });
+}));
+</script></body></html>
