@@ -57,7 +57,7 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:#80798c;font-size:1
 .contact-modal[hidden]{display:none}
 .contact-modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:22px}
 .contact-modal-backdrop{animation:contactBackdropIn .35s ease both}.contact-modal-panel{animation:contactPanelIn .48s cubic-bezier(.2,.8,.2,1) both;transform-origin:center}@keyframes contactBackdropIn{from{opacity:0}to{opacity:1}}@keyframes contactPanelIn{from{opacity:0;transform:translateY(18px) scale(.96);filter:blur(5px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}@media(prefers-reduced-motion:reduce){.contact-modal-backdrop,.contact-modal-panel{animation:none!important}}.contact-modal-backdrop{position:absolute;inset:0;background:rgba(3,2,8,.78);backdrop-filter:blur(12px)}
-.contact-modal-panel{position:relative;z-index:1;width:min(520px,100%);padding:clamp(28px,5vw,48px);border:1px solid #b79aff55;background:linear-gradient(145deg,#1a1226,#0b0911 72%);box-shadow:0 30px 100px #0009}
+.contact-modal-panel{position:relative;z-index:1;width:min(520px,100%);padding:clamp(28px,5vw,48px);border:1px solid rgba(194,166,255,.42);background:linear-gradient(145deg,rgba(35,25,51,.76),rgba(12,9,19,.72) 72%);-webkit-backdrop-filter:blur(28px) saturate(145%);backdrop-filter:blur(28px) saturate(145%);box-shadow:0 30px 100px #0009}
 .contact-modal-panel h2{font:600 clamp(42px,7vw,62px)/1.02 Manrope;letter-spacing:-.08em;margin:18px 0}
 .contact-modal-panel .contact-copy{font-size:13px;color:var(--muted);line-height:1.8}
 .contact-modal-close{position:absolute;right:17px;top:13px;background:none;border:0;color:#d9d0e7;font-size:30px;cursor:pointer}
@@ -75,7 +75,7 @@ body.modal-open{overflow:hidden}
 .consultation-panel{width:min(650px,100%);max-height:min(90vh,900px);overflow-y:auto}
 .consultation-panel h2{max-width:490px;font-size:clamp(38px,6vw,54px)}
 .consultation-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
-.consultation-form .field input,.consultation-form .field select{background:#09070f;border:1px solid #ffffff20;color:white;padding:13px 14px;width:100%;font-size:12px;min-width:0}
+.consultation-form .field input,.consultation-form .field select{background:rgba(8,7,13,.48);border:1px solid rgba(255,255,255,.18);color:white;padding:13px 14px;width:100%;font-size:12px;min-width:0}
 .consultation-form .field label{font-size:9px;letter-spacing:.08em;color:#c8bfd5}
 .consultation-form .field select option{background:#100d18}
 .date-shortcuts{display:flex;gap:7px;flex-wrap:wrap;margin-top:2px}.date-shortcuts button{border:1px solid #ffffff24;background:#ffffff08;color:#cfc3e4;padding:7px 11px;font-size:10px;cursor:pointer;transition:.2s}.date-shortcuts button:hover,.date-shortcuts button:focus-visible{border-color:#b99aff;background:#a78bfa18;color:#fff}.date-shortcuts button:focus-visible{outline:2px solid #a78bfa;outline-offset:2px}
