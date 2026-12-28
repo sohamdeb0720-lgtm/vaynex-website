@@ -81,6 +81,43 @@ html,body{background:#08070d!important}
  .card:hover{padding-left:6px!important}
  .nav .cta{padding:12px 16px!important;font-size:11px!important}
 }
+\n
+/* Subtle ambient glow instead of cards, circles or boxed treatments */
+.card{
+ position:relative!important;
+ isolation:isolate;
+ border:0!important;
+ border-top:1px solid rgba(190,157,255,.20)!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ padding:28px 8px 30px!important;
+ overflow:visible!important;
+}
+.card:before{
+ content:"";
+ position:absolute;
+ z-index:-1;
+ left:-24px;right:-24px;top:8%;bottom:4%;
+ background:radial-gradient(ellipse at 28% 48%,rgba(132,83,226,.13),rgba(105,67,177,.055) 42%,transparent 72%);
+ filter:blur(24px);
+ opacity:.72;
+ pointer-events:none;
+ transition:opacity .7s ease,transform .7s ease;
+}
+.card:hover:before{opacity:1;transform:scale(1.04)}
+.card:hover{padding-left:8px!important;border-color:rgba(190,157,255,.42)!important}
+.card b{text-shadow:0 0 18px rgba(169,133,255,.12)}
+.cards{gap:8px!important}
+.cta{
+ border:1px solid rgba(190,157,255,.48)!important;
+ background:rgba(113,69,193,.72)!important;
+ box-shadow:0 0 18px rgba(133,87,220,.18),0 0 42px rgba(112,72,191,.10),inset 0 0 18px rgba(255,255,255,.06)!important;
+}
+.cta:hover{box-shadow:0 0 24px rgba(156,111,244,.32),0 0 58px rgba(112,72,191,.20),inset 0 0 20px rgba(255,255,255,.08)!important}
+@media(max-width:700px){
+ .card{padding:23px 4px 26px!important}
+ .card:before{left:-16px;right:-16px;filter:blur(20px);opacity:.62}
+}
 \n</style></head><body>
 <div class="orb-bg" aria-hidden="true"><canvas id="orb"></canvas></div>
 <div class="page"><header class="nav"><div class="brand">VAYN<i>E</i>X</div><nav class="navlinks"><span>Expertise</span><span>Portfolio</span><span>Approach</span><span>FAQ</span></nav><span class="cta">Start a project ↗</span></header>
