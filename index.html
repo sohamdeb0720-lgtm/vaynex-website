@@ -214,28 +214,23 @@ button, input, select, textarea { max-width: 100%; }
 </style>
 <style id="nav-cta-modern">
 .nav-cta{
-  display:inline-flex;align-items:center;justify-content:center;gap:18px;
-  min-height:48px;padding:0 18px;
-  border:1px solid rgba(177,145,255,.48);border-radius:6px;
-  color:#fff;background:linear-gradient(135deg,#7546d5,#6039b5);
-  box-shadow:0 5px 18px rgba(104,65,190,.18);
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  min-height:44px;padding:0 2px;
+  border:0;border-radius:0;
+  color:#b99aff;background:transparent;box-shadow:none;
   font:650 12px/1 Manrope,sans-serif;letter-spacing:.01em;
-  cursor:pointer;transition:background .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease;
+  cursor:pointer;transition:color .22s ease,transform .22s ease;
 }
 .nav-cta-label{white-space:nowrap}
 .nav-cta-arrow{
-  display:inline-block;color:rgba(255,255,255,.92);
+  display:inline-block;color:currentColor;
   font:500 17px/1 Manrope,sans-serif;
   transition:transform .22s ease;
 }
-.nav-cta:hover{
-  transform:translateY(-1px);background:linear-gradient(135deg,#8355e4,#6a43c2);
-  border-color:rgba(207,185,255,.78);
-  box-shadow:0 8px 22px rgba(104,65,190,.25);
-}
+.nav-cta:hover{color:#d8c5ff;background:transparent;box-shadow:none;transform:translateY(-1px)}
 .nav-cta:hover .nav-cta-arrow{transform:translate(2px,-2px)}
 .nav-cta:active{transform:translateY(0)}
-.nav-cta:focus-visible{outline:2px solid #d7c2ff;outline-offset:4px}
+.nav-cta:focus-visible{outline:2px solid #b99aff;outline-offset:5px}
 @media(prefers-reduced-motion:reduce){.nav-cta,.nav-cta-arrow{transition:none!important}}
 </style>
 </head>
