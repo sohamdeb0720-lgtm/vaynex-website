@@ -36,6 +36,18 @@ html,body{background:#08070d!important}
 @media(max-width:700px){.orb-bg{opacity:.32!important}.hero{min-height:calc(100svh - 68px)}.section{min-height:0;padding-top:82px;padding-bottom:82px}}
 @media(prefers-reduced-motion:reduce){.reveal-on-scroll{opacity:1;transform:none;transition:none}}
 
+
+/* Match the 01 section to the same uninterrupted page canvas */
+.section,.section:nth-of-type(odd),.section:nth-of-type(even),.section:first-of-type{
+ background:transparent!important;
+ background-color:transparent!important;
+ background-image:none!important;
+ border-top:0!important;
+ box-shadow:none!important;
+}
+.section::before,.section::after{background:none!important;opacity:0!important}
+.section + .section{background:transparent!important}
+
 </style></head><body>
 <div class="orb-bg" aria-hidden="true"><canvas id="orb"></canvas></div>
 <div class="page"><header class="nav"><div class="brand">VAYN<i>E</i>X</div><nav class="navlinks"><span>Expertise</span><span>Portfolio</span><span>Approach</span><span>FAQ</span></nav><span class="cta">Start a project ↗</span></header>
