@@ -184,11 +184,11 @@
  .doctor img{width:86px;height:112px}
  .rates th,.rates td{font-size:8px;padding:10px 5px}
 }
-</style>
+.menu-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
 </head>
 <body>
 <div class="notice">A clinic website concept · Thoughtful care, clearly communicated</div>
-<header class="header"><div class="wrap nav"><a class="logo" href="#home">CAREWELL<span>.</span></a><button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="links"><a href="#care">Our care</a><a href="#doctors">Our doctors</a><a href="#fees">Consultation & fees</a><a href="#contact">Find us</a></nav><a class="nav-cta" href="#appointment">Request an appointment <span class="cta-arrow" aria-hidden="true">↗</span></a></div></header>
+<header class="header"><div class="wrap nav"><a class="logo" href="#home">CAREWELL<span>.</span></a><button class="menu" aria-label="Open navigation" aria-expanded="false"><span class="menu-label">Menu</span></button><nav class="links"><a href="#care">Our care</a><a href="#doctors">Our doctors</a><a href="#fees">Consultation & fees</a><a href="#contact">Find us</a></nav><a class="nav-cta" href="#appointment">Request an appointment <span class="cta-arrow" aria-hidden="true">↗</span></a></div></header>
 <main id="home">
 <section class="hero full-hero"><div class="reveal"><span class="eyebrow">Your health, our priority</span><h1>Care that feels <em>closer.</em></h1><p>A welcoming neighbourhood clinic concept designed to make trusted healthcare information easier to find — from services and doctor profiles to consultation details and directions.</p><div class="actions"><a class="btn" href="#appointment">Request an appointment <span class="cta-arrow" aria-hidden="true">↗</span></a><a class="btn secondary" href="#care">Explore our care</a></div></div><div class="hero-image reveal"><img src="https://storage.googleapis.com/zospital-cms-media/impact_of_internet_on_doctor_patient_relationship_india_76fd74ee7e.jpg" alt="Indian doctor discussing care with a patient in an Indian clinic"><span class="image-note">A considered approach to everyday care</span></div></section>
 <section class="trust"><div class="wrap trust-grid"><div><strong>Clear information</strong><span>Services & consultation details</span></div><div><strong>People-first care</strong><span>Meet your care team</span></div><div><strong>Easy to reach</strong><span>Contact & directions</span></div></div></section>
@@ -201,7 +201,7 @@
 </main>
 <footer class="footer"><div class="wrap foot"><div><strong style="font:700 19px Manrope;letter-spacing:-.04em">CAREWELL.</strong><br><small>Clinic website concept · Demonstration only</small></div><div class="credit">A healthcare website concept by VAYNEX Digital Studio</div></div></footer>
 <script>
-const menu=document.querySelector('.menu'),links=document.querySelector('.links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+const menu=document.querySelector('.menu'),links=document.querySelector('.links');menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation')});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')}));
 const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -4% 0px'});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body></html>
