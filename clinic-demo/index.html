@@ -34,19 +34,169 @@
  .full-hero .hero-image:after{background:linear-gradient(0deg,rgba(9,29,25,.88) 0%,rgba(9,29,25,.55) 48%,rgba(9,29,25,.08) 100%)}
  .full-hero .image-note{right:18px;bottom:16px;font-size:8px;padding:10px}
 }
+
+/* Mobile-first refinements */
+@media(max-width:640px){
+ html,body{width:100%;overflow-x:hidden}
+ .notice{font-size:8px;letter-spacing:.1em;padding:9px 12px;line-height:1.5}
+ .header{height:64px}
+ .header .wrap{width:calc(100% - 32px)}
+ .nav{min-height:64px}
+ .menu{width:42px;height:42px;display:grid;place-items:center;font-size:0;border:1px solid var(--line);border-radius:50%;position:relative}
+ .menu:before,.menu:after{content:"";position:absolute;width:17px;height:1.5px;background:var(--ink);left:12px;transition:transform .25s}
+ .menu:before{transform:translateY(-4px)}
+ .menu:after{transform:translateY(4px)}
+ .menu[aria-expanded="true"]:before{transform:rotate(45deg)}
+ .menu[aria-expanded="true"]:after{transform:rotate(-45deg)}
+ .links{top:63px;left:0;right:0;padding:22px 24px 25px;box-shadow:0 16px 24px #17332f12}
+ .links a{font-size:11px;padding:8px 0}
+ .full-hero{min-height:calc(100svh - 64px);min-height:calc(100dvh - 64px);align-items:flex-end}
+ .full-hero>.reveal{width:calc(100% - 40px);padding:64px 0 74px}
+ .full-hero h1{font-size:clamp(48px,13vw,66px);line-height:.99;letter-spacing:-.06em;margin:16px 0}
+ .full-hero .eyebrow{font-size:8px;letter-spacing:.16em}
+ .full-hero p{font-size:12px;line-height:1.8;max-width:34em;margin:0}
+ .full-hero .actions{gap:9px;margin-top:21px}
+ .full-hero .btn{width:100%;justify-content:center;min-height:49px;padding:13px 14px;font-size:9px}
+ .full-hero .hero-image img{object-position:61% center}
+ .full-hero .hero-image:after{background:linear-gradient(0deg,rgba(9,29,25,.94) 0%,rgba(9,29,25,.72) 43%,rgba(9,29,25,.12) 100%)}
+ .full-hero .image-note{display:none}
+ .trust{padding:26px 0}
+ .trust-grid{gap:20px}
+ .trust strong{font-size:20px}
+ .trust span{font-size:8px}
+ .section{padding:60px 0}
+ .section-head h2,.story h2{font-size:clamp(37px,10vw,45px)}
+ .section-head p,.story p{font-size:12px;line-height:1.85}
+ .service{padding:22px}
+ .service h3{font-size:23px}
+ .story{padding:56px 0;gap:25px}
+ .story-image{height:100vw;max-height:370px;min-height:270px}
+ .doctor{grid-template-columns:100px minmax(0,1fr);gap:13px;padding:11px}
+ .doctor img{width:100px;height:126px}
+ .doctor h3{font-size:18px}
+ .doctor p{font-size:10px;overflow-wrap:anywhere}
+ .rates{border-radius:3px}
+ .rates-head{padding:19px 16px}
+ .rates-head h3{font-size:22px}
+ .rates table{table-layout:fixed}
+ .rates th,.rates td{padding:12px 7px;font-size:9px;line-height:1.45;overflow-wrap:anywhere}
+ .rates th{font-size:8px;letter-spacing:.04em}
+ .rates th:nth-child(2),.rates td:nth-child(2){display:none}
+ .rates th:nth-child(1){width:37%}
+ .rates th:nth-child(3){width:36%}
+ .rates th:nth-child(4){width:27%}
+ .rate-note{padding:14px 15px;font-size:9px}
+ .languages{gap:6px}
+ .appointment{padding:58px 0}
+ .appointment h2{font-size:clamp(36px,10vw,48px)}
+ .appointment p{font-size:12px}
+ .appointment .btn{width:100%;justify-content:center}
+ .contact-card{padding:22px}
+ .map{min-height:190px}
+ .foot{gap:12px}
+ .credit{line-height:1.7}
+}
+@media(min-width:641px) and (max-width:900px){
+ .header .wrap{width:calc(100% - 36px)}
+ .links{gap:14px;font-size:9px}
+ .nav-cta{padding:12px;font-size:9px}
+ .full-hero>.reveal{width:calc(100% - 48px)}
+}
+@media(max-width:360px){
+ .full-hero>.reveal{width:calc(100% - 32px)}
+ .full-hero h1{font-size:47px}
+ .doctor{grid-template-columns:86px minmax(0,1fr)}
+ .doctor img{width:86px;height:112px}
+ .rates th,.rates td{font-size:8px;padding:10px 5px}
+}
+.cta-arrow{display:inline-flex;align-items:center;justify-content:center;font-size:13px;line-height:1;transition:transform .25s ease}.btn:hover .cta-arrow,.nav-cta:hover .cta-arrow{transform:translate(2px,-2px)}
+/* Mobile-first refinements */
+@media(max-width:640px){
+ html,body{width:100%;overflow-x:hidden}
+ .notice{font-size:8px;letter-spacing:.1em;padding:9px 12px;line-height:1.5}
+ .header{height:64px}
+ .header .wrap{width:calc(100% - 32px)}
+ .nav{min-height:64px}
+ .menu{width:42px;height:42px;display:grid;place-items:center;font-size:0;border:1px solid var(--line);border-radius:50%;position:relative}
+ .menu:before,.menu:after{content:"";position:absolute;width:17px;height:1.5px;background:var(--ink);left:12px;transition:transform .25s}
+ .menu:before{transform:translateY(-4px)}
+ .menu:after{transform:translateY(4px)}
+ .menu[aria-expanded="true"]:before{transform:rotate(45deg)}
+ .menu[aria-expanded="true"]:after{transform:rotate(-45deg)}
+ .links{top:63px;left:0;right:0;padding:22px 24px 25px;box-shadow:0 16px 24px #17332f12}
+ .links a{font-size:11px;padding:8px 0}
+ .full-hero{min-height:calc(100svh - 64px);min-height:calc(100dvh - 64px);align-items:flex-end}
+ .full-hero>.reveal{width:calc(100% - 40px);padding:64px 0 74px}
+ .full-hero h1{font-size:clamp(48px,13vw,66px);line-height:.99;letter-spacing:-.06em;margin:16px 0}
+ .full-hero .eyebrow{font-size:8px;letter-spacing:.16em}
+ .full-hero p{font-size:12px;line-height:1.8;max-width:34em;margin:0}
+ .full-hero .actions{gap:9px;margin-top:21px}
+ .full-hero .btn{width:100%;justify-content:center;min-height:49px;padding:13px 14px;font-size:9px}
+ .full-hero .hero-image img{object-position:61% center}
+ .full-hero .hero-image:after{background:linear-gradient(0deg,rgba(9,29,25,.94) 0%,rgba(9,29,25,.72) 43%,rgba(9,29,25,.12) 100%)}
+ .full-hero .image-note{display:none}
+ .trust{padding:26px 0}
+ .trust-grid{gap:20px}
+ .trust strong{font-size:20px}
+ .trust span{font-size:8px}
+ .section{padding:60px 0}
+ .section-head h2,.story h2{font-size:clamp(37px,10vw,45px)}
+ .section-head p,.story p{font-size:12px;line-height:1.85}
+ .service{padding:22px}
+ .service h3{font-size:23px}
+ .story{padding:56px 0;gap:25px}
+ .story-image{height:100vw;max-height:370px;min-height:270px}
+ .doctor{grid-template-columns:100px minmax(0,1fr);gap:13px;padding:11px}
+ .doctor img{width:100px;height:126px}
+ .doctor h3{font-size:18px}
+ .doctor p{font-size:10px;overflow-wrap:anywhere}
+ .rates{border-radius:3px}
+ .rates-head{padding:19px 16px}
+ .rates-head h3{font-size:22px}
+ .rates table{table-layout:fixed}
+ .rates th,.rates td{padding:12px 7px;font-size:9px;line-height:1.45;overflow-wrap:anywhere}
+ .rates th{font-size:8px;letter-spacing:.04em}
+ .rates th:nth-child(2),.rates td:nth-child(2){display:none}
+ .rates th:nth-child(1){width:37%}
+ .rates th:nth-child(3){width:36%}
+ .rates th:nth-child(4){width:27%}
+ .rate-note{padding:14px 15px;font-size:9px}
+ .languages{gap:6px}
+ .appointment{padding:58px 0}
+ .appointment h2{font-size:clamp(36px,10vw,48px)}
+ .appointment p{font-size:12px}
+ .appointment .btn{width:100%;justify-content:center}
+ .contact-card{padding:22px}
+ .map{min-height:190px}
+ .foot{gap:12px}
+ .credit{line-height:1.7}
+}
+@media(min-width:641px) and (max-width:900px){
+ .header .wrap{width:calc(100% - 36px)}
+ .links{gap:14px;font-size:9px}
+ .nav-cta{padding:12px;font-size:9px}
+ .full-hero>.reveal{width:calc(100% - 48px)}
+}
+@media(max-width:360px){
+ .full-hero>.reveal{width:calc(100% - 32px)}
+ .full-hero h1{font-size:47px}
+ .doctor{grid-template-columns:86px minmax(0,1fr)}
+ .doctor img{width:86px;height:112px}
+ .rates th,.rates td{font-size:8px;padding:10px 5px}
+}
 </style>
 </head>
 <body>
 <div class="notice">A clinic website concept · Thoughtful care, clearly communicated</div>
-<header class="header"><div class="wrap nav"><a class="logo" href="#home">CAREWELL<span>.</span></a><button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="links"><a href="#care">Our care</a><a href="#doctors">Our doctors</a><a href="#fees">Consultation & fees</a><a href="#contact">Find us</a></nav><a class="nav-cta" href="#appointment">Request an appointment ↗</a></div></header>
+<header class="header"><div class="wrap nav"><a class="logo" href="#home">CAREWELL<span>.</span></a><button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="links"><a href="#care">Our care</a><a href="#doctors">Our doctors</a><a href="#fees">Consultation & fees</a><a href="#contact">Find us</a></nav><a class="nav-cta" href="#appointment">Request an appointment <span class="cta-arrow" aria-hidden="true">↗</span></a></div></header>
 <main id="home">
-<section class="hero full-hero"><div class="reveal"><span class="eyebrow">Your health, our priority</span><h1>Care that feels <em>closer.</em></h1><p>A welcoming neighbourhood clinic concept designed to make trusted healthcare information easier to find — from services and doctor profiles to consultation details and directions.</p><div class="actions"><a class="btn" href="#appointment">Request an appointment ↗</a><a class="btn secondary" href="#care">Explore our care</a></div></div><div class="hero-image reveal"><img src="https://storage.googleapis.com/zospital-cms-media/impact_of_internet_on_doctor_patient_relationship_india_76fd74ee7e.jpg" alt="Indian doctor discussing care with a patient in an Indian clinic"><span class="image-note">A considered approach to everyday care</span></div></section>
+<section class="hero full-hero"><div class="reveal"><span class="eyebrow">Your health, our priority</span><h1>Care that feels <em>closer.</em></h1><p>A welcoming neighbourhood clinic concept designed to make trusted healthcare information easier to find — from services and doctor profiles to consultation details and directions.</p><div class="actions"><a class="btn" href="#appointment">Request an appointment <span class="cta-arrow" aria-hidden="true">↗</span></a><a class="btn secondary" href="#care">Explore our care</a></div></div><div class="hero-image reveal"><img src="https://storage.googleapis.com/zospital-cms-media/impact_of_internet_on_doctor_patient_relationship_india_76fd74ee7e.jpg" alt="Indian doctor discussing care with a patient in an Indian clinic"><span class="image-note">A considered approach to everyday care</span></div></section>
 <section class="trust"><div class="wrap trust-grid"><div><strong>Clear information</strong><span>Services & consultation details</span></div><div><strong>People-first care</strong><span>Meet your care team</span></div><div><strong>Easy to reach</strong><span>Contact & directions</span></div></div></section>
 <section class="section" id="care"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">How we can help</span><h2>Care for every chapter.</h2><p>Example service categories for this website concept. The clinic can replace these with its actual specialities and offerings.</p></div><div class="service-grid"><article class="service reveal"><small>01 / CONSULTATION</small><h3>General consultations</h3><p>Routine consultations and guidance for common health concerns.</p></article><article class="service reveal"><small>02 / PREVENTION</small><h3>Preventive health</h3><p>Health check-ups and preventive care information, based on services offered.</p></article><article class="service reveal"><small>03 / FOLLOW-UP</small><h3>Ongoing care</h3><p>Follow-up visits and continuity of care for existing patients.</p></article></div></div></section>
-<section class="story"><div class="wrap" style="display:contents"><div class="story-image reveal"><img src="https://storage.googleapis.com/zospital-cms-media/pre_anesthesia_checkup_pac_guide_surgical_safety_6f26640e9b.jpg" alt="Indian woman patient speaking with a doctor in a clinic"></div><div class="reveal"><span class="eyebrow">A more personal experience</span><h2>Healthcare starts with being heard.</h2><p>A clinic website should help patients understand where to go, what to expect and how to get in touch. This concept gives essential information a calm, clear home — without making medical promises or replacing professional advice.</p><a class="btn" href="#contact">Clinic information <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="story"><div class="wrap" style="display:contents"><div class="story-image reveal"><img src="https://storage.googleapis.com/zospital-cms-media/pre_anesthesia_checkup_pac_guide_surgical_safety_6f26640e9b.jpg" alt="Indian woman patient speaking with a doctor in a clinic"></div><div class="reveal"><span class="eyebrow">A more personal experience</span><h2>Healthcare starts with being heard.</h2><p>A clinic website should help patients understand where to go, what to expect and how to get in touch. This concept gives essential information a calm, clear home — without making medical promises or replacing professional advice.</p><a class="btn" href="#contact">Clinic information <span class="cta-arrow" aria-hidden="true">↗</span></a></div></div></section>
 <section class="section" id="doctors"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">The people behind your care</span><h2>Meet the care team.</h2><p>Doctor details below are placeholders. Real names, qualifications and medical registration numbers should be added only after verification by the clinic.</p></div><div class="doctors"><article class="doctor reveal"><img src="https://kdahweb-static-1.kokilabenhospital.com/kdah-2019/slider/15800148161035.jpg" alt="Indian doctor portrait placeholder"><div><h3>Dr. [Doctor name]</h3><p>[Verified qualification / speciality]</p><p class="placeholder">Medical registration no.: [To be supplied by clinic]</p></div></article><article class="doctor reveal"><img src="https://smihospital.com/uploads/other/133568589540853609_opd.jpg" alt="Doctor portrait placeholder"><div><h3>Dr. [Doctor name]</h3><p>[Verified qualification / speciality]</p><p class="placeholder">Medical registration no.: [To be supplied by clinic]</p></div></article></div></div></section>
 <section class="section" id="fees" style="background:#edf3ef"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">Clear, accessible information</span><h2>Consultation & fee information.</h2><p>A sample structure for publishing a clinic's confirmed charges. No prices have been invented for this concept.</p><div class="languages" style="justify-content:center;margin-top:18px"><span>मराठी</span><span>हिन्दी</span><span>English</span></div></div><div class="rates reveal"><div class="rates-head"><h3>Indicative service list / नमुना शुल्क सूची</h3><span>Illustrative layout · Clinic to verify all entries</span></div><table><thead><tr><th>Service</th><th>सेवा</th><th>सेवा (मराठी)</th><th style="text-align:right">Fee</th></tr></thead><tbody><tr><td>First consultation</td><td>पहली परामर्श</td><td>प्रथम सल्ला</td><td>To confirm</td></tr><tr><td>Follow-up visit</td><td>फॉलो-अप</td><td>पुनर्तपासणी</td><td>To confirm</td></tr><tr><td>Basic check-up</td><td>सामान्य जांच</td><td>मूलभूत तपासणी</td><td>To confirm</td></tr></tbody></table><p class="rate-note">All service names, translations and fees must be reviewed and approved by the clinic before publication. This demonstration is not a compliance certificate or legal advice.</p></div></div></section>
-<section class="appointment" id="appointment"><div class="wrap"><span class="eyebrow" style="color:#b9d5c8">A simple next step</span><h2>Let's plan your visit.</h2><p>Contact the clinic to confirm availability, consultation timings and the information you may need to bring.</p><a class="btn" href="#contact">View contact details <span aria-hidden="true">↗</span></a></div></section>
+<section class="appointment" id="appointment"><div class="wrap"><span class="eyebrow" style="color:#b9d5c8">A simple next step</span><h2>Let's plan your visit.</h2><p>Contact the clinic to confirm availability, consultation timings and the information you may need to bring.</p><a class="btn" href="#contact">View contact details <span class="cta-arrow" aria-hidden="true">↗</span></a></div></section>
 <section class="section" id="contact"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">Visit or get in touch</span><h2>Here when you need us.</h2><p>Replace the sample details below with the clinic's verified contact information.</p></div><div class="contact-grid"><div class="contact-card reveal"><h3>Clinic details</h3><p><strong>Address</strong><br>[Clinic address, city, PIN]</p><p><strong>Hours</strong><br>[Days and consultation hours]</p><p><strong>Phone</strong><br>[Clinic phone number]</p><p><strong>Email</strong><br>[Clinic email address]</p></div><div class="map reveal"><span>Clinic location map · Add verified address</span></div></div></div></section>
 </main>
 <footer class="footer"><div class="wrap foot"><div><strong style="font:700 19px Manrope;letter-spacing:-.04em">CAREWELL.</strong><br><small>Clinic website concept · Demonstration only</small></div><div class="credit">A healthcare website concept by VAYNEX Digital Studio</div></div></footer>
