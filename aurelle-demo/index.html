@@ -19,7 +19,7 @@
 .header{background:rgba(7,7,7,.94);color:#f3f0ea;border-bottom:1px solid rgba(255,255,255,.16)}
 .brand{letter-spacing:.22em}
 .home-hero{min-height:calc(100svh - 110px);height:760px;max-height:900px;position:relative;isolation:isolate;overflow:hidden;background:#080808;color:#f5f2ec;display:flex;align-items:center;padding:clamp(55px,8vw,120px) clamp(26px,8.2vw,126px)}
-.home-hero:before{content:"";position:absolute;inset:0;z-index:-2;background-image:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.55) 34%,rgba(0,0,0,.08) 72%),linear-gradient(0deg,rgba(0,0,0,.28),transparent 35%),url("https://mir-s3-cdn-cf.behance.net/project_modules/1400/d746a7219933419.67ba4c395e666.png");background-size:cover;background-position:center 54%;filter:brightness(.82) contrast(1.08)}
+.home-hero:before{content:"";position:absolute;inset:0;z-index:-2;background-image:linear-gradient(90deg,rgba(0,0,0,.84) 0%,rgba(0,0,0,.56) 34%,rgba(0,0,0,.12) 72%),linear-gradient(0deg,rgba(0,0,0,.30),transparent 35%),url("https://mir-s3-cdn-cf.behance.net/project_modules/1400/d746a7219933419.67ba4c395e666.png"),url("https://images.pexels.com/photos/153539/pexels-photo-153539.jpeg?auto=compress&cs=tinysrgb&w=2200");background-size:cover,cover,cover,cover;background-position:center,center,center 58%,center 50%;background-blend-mode:normal,normal,screen,normal;filter:brightness(.90) contrast(1.12)}
 .home-hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 72% 52%,transparent 10%,rgba(0,0,0,.28) 80%)}
 .home-copy{position:relative;z-index:1;max-width:570px;margin-top:-8px}
 .home-kicker,.intro-kicker{display:block;font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:#d0b47d}
@@ -40,7 +40,7 @@
 .collection-section .intro{padding-top:5px}
 @media(max-width:700px){
  .home-hero{height:calc(100svh - 98px);min-height:680px;padding:60px 25px 90px;align-items:flex-end}
- .home-hero:before{background-image:linear-gradient(0deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.48) 52%,rgba(0,0,0,.12) 100%),url("https://mir-s3-cdn-cf.behance.net/project_modules/1400/d746a7219933419.67ba4c395e666.png");background-position:58% center}
+ .home-hero:before{background-image:linear-gradient(0deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.48) 52%,rgba(0,0,0,.12) 100%),url("https://mir-s3-cdn-cf.behance.net/project_modules/1400/d746a7219933419.67ba4c395e666.png"),url("https://images.pexels.com/photos/153539/pexels-photo-153539.jpeg?auto=compress&cs=tinysrgb&w=1400");background-size:cover,cover,cover;background-position:center,58% center,center 45%;background-blend-mode:normal,screen,normal}
  .home-copy{margin:0;max-width:100%}.home-copy h1{font-size:clamp(65px,17vw,92px);margin:22px 0 18px}
  .home-copy p{font-size:12px;margin-bottom:28px}.home-side-note{right:17px;bottom:38%;font-size:8px}
  .home-pagination{bottom:22px}.brand-intro{padding:72px 22px}
