@@ -94,6 +94,64 @@ footer{background:rgba(12,11,10,.94)!important;color:#DAD6CF!important;border-to
  header{background:rgba(218,214,207,.97)!important}
  .hero-copy{background:rgba(26,23,19,.78)!important}
 }
+
+/* Reference-matched AURELLE art direction */
+:root{--espresso:#1A1713;--blue:#837E78;--ice:#DAD6CF;--beige:#837E78;--ivory:#DAD6CF;--white:#E8E3DC;--muted:#BDB6AE;--gild:#A88545;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',sans-serif}
+html{background:#1A1713;scroll-behavior:smooth}
+body{margin:0;color:#DAD6CF;background:#1A1713;font-family:var(--sans);background-image:radial-gradient(ellipse at 12% 20%,rgba(131,126,120,.28),transparent 38%),radial-gradient(ellipse at 85% 68%,rgba(168,133,69,.12),transparent 34%),repeating-linear-gradient(132deg,transparent 0 28px,rgba(218,214,207,.055) 29px,transparent 32px 70px),repeating-linear-gradient(132deg,rgba(131,126,120,.15) 0 1px,transparent 2px 12px),linear-gradient(130deg,#28241f,#151310 52%,#24201b);background-attachment:fixed}
+.announcement{height:31px;background:#1A1713;color:#DAD6CF;border-bottom:1px solid rgba(168,133,69,.28);font-size:9px;letter-spacing:.18em}
+header{height:78px;position:sticky;top:0;z-index:30;background:rgba(218,214,207,.97);backdrop-filter:blur(18px);border-bottom:1px solid rgba(26,23,19,.15);padding:0 5.2%}
+.brand{font:400 29px/1 var(--serif);letter-spacing:.18em;color:#1A1713}
+nav{gap:34px;color:#1A1713;font-size:10px;letter-spacing:.13em}
+nav a,.header-actions button{color:#1A1713}nav a:hover{color:#A88545}
+main{display:flex;flex-direction:column}
+.hero{order:1;display:block;min-height:0;padding:0;background:transparent;overflow:visible}
+.hero-copy{padding:58px 6% 22px;display:flex;align-items:center;text-align:center;flex-direction:column;background:none!important}
+.hero-copy .kicker{color:#A88545;font-size:10px;letter-spacing:.28em}
+.hero h1{font:clamp(48px,5.3vw,76px)/1.03 var(--serif);font-weight:400;letter-spacing:-.045em;color:#E7E1D8;margin:24px auto 18px;max-width:900px}
+.hero h1 i{font-weight:400}.hero-copy p{max-width:650px;color:#DAD6CF;font-size:13px;line-height:1.8;margin:0}
+.hero-visual,.hero-note,.actions{display:none!important}
+.products{order:2;padding:26px 8.5% 34px;background:transparent!important}
+.products .section-head{display:none}
+.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.product{min-width:0}.product-image{aspect-ratio:1/1.08;background:#26221d;border:1px solid rgba(218,214,207,.16);overflow:hidden}
+.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+.product:hover .product-image img{transform:scale(1.055);filter:brightness(1.06)}
+.add{left:10px;right:10px;bottom:10px;height:43px;background:#A88545;color:#1A1713;font-size:9px;letter-spacing:.16em;transition:background .25s,transform .25s}
+.add:hover{background:#DAD6CF;transform:translateY(-2px)}
+.product-info{padding:13px 2px 0}.product-info h3{font:20px/1.2 var(--serif);color:#E8E3DC;margin:0 0 6px}
+.product-info p{font-size:11px;color:#DAD6CF;opacity:.8;margin:0 0 10px}.price{font-size:12px;color:#DAD6CF}
+.strip{order:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:transparent!important;margin:0 6.5%;padding:20px 0 34px;gap:0;border-top:1px solid rgba(218,214,207,.5)}
+.strip div{text-align:left;padding:8px 24px;border-right:1px solid rgba(218,214,207,.42);font-size:0;letter-spacing:0;text-transform:none}
+.strip div:last-child{border-right:0}
+.strip small{display:block;color:#A88545;font-size:10px;letter-spacing:.18em;margin-bottom:16px}
+.strip b{display:block;font:23px/1.2 var(--serif);font-weight:400;color:#E8E3DC;margin-bottom:10px}
+.strip span{display:block;color:#DAD6CF;font-size:11px;line-height:1.7}
+.collections,.story,.campaign,.details,#faq{display:none!important}
+footer{background:#11100e;color:#DAD6CF;border-top:1px solid rgba(168,133,69,.3);padding:48px 7% 22px}
+.footer-brand{font:400 26px var(--serif);letter-spacing:.18em}
+.footer-grid p,.footer-links,.footer-bottom{color:#BDB6AE}
+.btn{background:#A88545;border-color:#A88545;color:#1A1713}.panel{background:#DAD6CF;color:#1A1713}
+.reveal{opacity:1;transform:none}
+@media(max-width:760px){
+ .announcement{height:28px;font-size:8px;letter-spacing:.12em}
+ header{height:auto;min-height:66px;padding:12px 5%;display:grid;grid-template-columns:1fr auto;gap:10px}
+ .brand{font-size:24px}
+ nav{grid-column:1/-1;grid-row:2;display:flex;justify-content:space-between;gap:10px;width:100%;font-size:8px;padding:7px 0 2px}
+ .header-actions{grid-column:2;grid-row:1}.header-actions button{font-size:9px}
+ .hero-copy{padding:46px 7% 18px}.hero h1{font-size:clamp(39px,10vw,58px);line-height:1.04;margin:20px auto 14px}
+ .hero-copy p{font-size:12px;max-width:340px}
+ .products{padding:22px 5% 24px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+ .product-image{aspect-ratio:.88}.add{height:39px;left:7px;right:7px;bottom:7px;font-size:8px}
+ .product-info h3{font-size:17px}.product-info p{font-size:10px;line-height:1.5}
+ .strip{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 5%;padding:16px 0 26px}
+ .strip div{padding:12px 13px;border-bottom:1px solid rgba(218,214,207,.25)}
+ .strip div:nth-child(2){border-right:0}.strip div:nth-child(3),.strip div:nth-child(4){border-bottom:0}
+ .strip b{font-size:20px}.strip span{font-size:10px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .footer-bottom{gap:12px;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style></head>
 <body>
 <div class="announcement">A little timelessness, thoughtfully made · Complimentary gift wrap</div>
@@ -102,13 +160,13 @@ footer{background:rgba(12,11,10,.94)!important;color:#DAD6CF!important;border-to
 <section class="hero"><div class="hero-copy"><div class="kicker">A study in quiet elegance</div><h1>Details that<br><i>stay with you.</i></h1><p>Jewellery for the moments that make you, you. Discover delicate forms, considered finishes and pieces made to become part of your everyday.</p><div class="actions"><a class="btn" href="#shop">Discover the collection</a><a class="btn ghost" href="#story">Our philosophy</a></div></div><div class="hero-visual"><div class="hero-note">“Beauty lives in the details.”</div></div></section>
 <div class="strip"><div>Considered design<span>Less, but meaningful</span></div><div>Everyday heirlooms<span>Made to be kept close</span></div><div>Thoughtful gifting<span>For every kind of moment</span></div></div>
 <section class="collections" id="collections"><div class="section-head"><div class="kicker">Find your signature</div><h2>Made for every version of you.</h2><p>Explore a collection shaped by soft lines, sculptural silhouettes and the quiet confidence of simplicity.</p></div><div class="collection-grid"><a class="collection" href="#shop"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1100&q=85" alt="Sculptural gold jewellery"><div class="collection-label"><h3>The sculptural edit</h3><span>Pieces with presence ↗</span></div></a><a class="collection" href="#shop"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=850&q=85" alt="Delicate jewellery"><div class="collection-label"><h3>Everyday forms</h3><span>Quietly distinctive ↗</span></div></a><a class="collection" href="#shop"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=850&q=85" alt="Fine jewellery ring"><div class="collection-label"><h3>Little treasures</h3><span>Keep close ↗</span></div></a></div></section>
-<section class="story" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1100&q=85" alt="Jewellery details in soft light"></div><div class="story-copy"><div class="kicker">The Palmira point of view</div><h2>Not just worn.<br><i>Made your own.</i></h2><p>We believe the most meaningful pieces are the ones that find their way into your everyday. The necklace you reach for without thinking. The ring that reminds you of a moment. The small detail that feels unmistakably yours.</p><p>PALMIRA celebrates thoughtful design and the beauty of restraint — jewellery that leaves room for your own story.</p><div class="signature">A little piece of you.</div></div></section>
+<section class="story" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1100&q=85" alt="Jewellery details in soft light"></div><div class="story-copy"><div class="kicker">The AURELLE point of view</div><h2>Not just worn.<br><i>Made your own.</i></h2><p>We believe the most meaningful pieces are the ones that find their way into your everyday. The necklace you reach for without thinking. The ring that reminds you of a moment. The small detail that feels unmistakably yours.</p><p>AURELLE celebrates thoughtful design and the beauty of restraint — jewellery that leaves room for your own story.</p><div class="signature">A little piece of you.</div></div></section>
 <section class="products" id="shop"><div class="section-head"><div class="kicker">The Palmira selection</div><h2>Objects of affection.</h2><p>A curated first look at pieces designed to move effortlessly between everyday and occasion.</p></div><div class="product-grid" id="productGrid"></div></section>
 <section class="campaign" id="journal"><div><div class="kicker">A moment to remember</div><h2>Some things become part of your story.</h2><p>Choose the pieces that feel like you. Wear them often. Let them mean something.</p><a class="btn" href="#shop">Find your piece</a></div></section>
 <section class="details"><div class="details-image"><img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1000&q=85" alt="Jewellery presented as a thoughtful gift"></div><div><div class="kicker">The art of giving</div><h2>A beautiful beginning, beautifully wrapped.</h2><p>Whether it is a gift for someone you love or a little something for yourself, the experience should feel considered from the very first moment.</p><a class="btn ghost" href="#faq">A few things to know</a></div></section>
 <section id="faq"><div class="section-head"><div class="kicker">The finer details</div><h2>Good to know.</h2></div><div class="faq"><div class="faq-item"><button class="question">What materials are used? <span>+</span></button><div class="answer">Material specifications will be confirmed on each product page before launch. We believe every piece should be described clearly and honestly.</div></div><div class="faq-item"><button class="question">Do you offer gift packaging? <span>+</span></button><div class="answer">This concept includes a gift-ready experience. Final packaging and personalisation options can be tailored to the brand.</div></div><div class="faq-item"><button class="question">Can I place an order here? <span>+</span></button><div class="answer">This is a visual store concept. Checkout, payment, shipping and returns are not connected in this preview.</div></div><div class="faq-item"><button class="question">How should I care for my jewellery? <span>+</span></button><div class="answer">Care guidance will depend on the confirmed materials and finish of each piece, and will be included with the final product information.</div></div></div></section>
 </main>
-<footer><div class="footer-grid"><div><div class="footer-brand">PALMIRA<small>J E W E L R Y</small></div><p>Considered pieces for the moments that make you. A modern expression of quiet elegance.</p></div><div><h4>Explore</h4><div class="footer-links"><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#shop">The edit</a><a href="#faq">FAQs</a></div></div><div><h4>Connect</h4><div class="footer-links"><a href="mailto:hello@palmira.example">Email us</a><a href="#home">Instagram</a></div></div></div><div class="footer-bottom"><span>© 2026 PALMIRA JEWELRY · CONCEPT PREVIEW</span><span>Crafted by VAYNEX® Digital Studio</span></div></footer>
+<footer><div class="footer-grid"><div><div class="footer-brand">AURELLE</div><p>Considered pieces for the moments that make you. A modern expression of quiet elegance.</p></div><div><h4>Explore</h4><div class="footer-links"><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#shop">The edit</a><a href="#faq">FAQs</a></div></div><div><h4>Connect</h4><div class="footer-links"><a href="mailto:hello@palmira.example">Email us</a><a href="#home">Instagram</a></div></div></div><div class="footer-bottom"><span>© 2026 AURELLE · CONCEPT PREVIEW</span><span>Crafted by VAYNEX® Digital Studio</span></div></footer>
 <div class="drawer" id="drawer"><div class="panel"><div class="panel-head"><h3>Your bag</h3><button id="closeBag">×</button></div><div class="bag-items" id="bagItems">Your bag is waiting for a little something.</div><div class="subtotal">Subtotal <b id="subtotal">₹0</b><p>This is a concept preview. Checkout and payments are not enabled.</p><button class="btn" id="continue">Continue exploring</button></div></div></div><div class="toast" id="toast">Added to your bag</div>
 <script>
 const products=[['Serein Drop Earrings','A soft glimmer, close to you.',2490,'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85'],['The Stillwater Chain','A delicate layer for every day.',3290,'https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85'],['Forma Cuff','A sculptural touch of simplicity.',2890,'https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=85'],['Solace Ring','A little detail, entirely yours.',2190,'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85']];
