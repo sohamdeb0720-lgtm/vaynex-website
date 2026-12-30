@@ -1,379 +1,63 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>AURELLE — Everyday, made extraordinary | VAYNEX</title><meta name="description" content="A premium everyday jewellery brand concept by VAYNEX Digital Studio."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet"><style>
-.atlas-image{display:block;width:100%;height:100%;min-height:220px;background-image:url('/jewellery-demo/assets/aurelle-atlas.webp');background-repeat:no-repeat;background-size:300% 200%;border-radius:inherit;transform:translateZ(0);transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .7s;filter:saturate(.96)}
-.atlas-5{background-position:0% 0%}.atlas-0{background-position:50% 0%}.atlas-1{background-position:100% 0%}.atlas-2{background-position:0% 100%}.atlas-3{background-position:50% 100%}.atlas-4{background-position:100% 100%}
-.productimg:hover .atlas-image,.collection:hover .atlas-image,.story:hover .atlas-image{transform:scale(1.045) translateZ(20px);filter:saturate(1.08)}
-
-:root{--ivory:#f7f3ec;--paper:#fffdf9;--gold:#ad8952;--ink:#30251f;--muted:#766b60;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.bar{background:var(--ink);color:white;text-align:center;padding:10px;font-size:9px;letter-spacing:.2em;text-transform:uppercase}.nav{height:74px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#f7f3ecee;backdrop-filter:blur(12px);z-index:4;border-bottom:1px solid #30251f20}.logo{font:27px var(--serif);letter-spacing:.18em}.links{display:flex;gap:27px;font-size:9px;letter-spacing:.16em;text-transform:uppercase}.bag{border:0;background:none;font-size:10px;letter-spacing:.1em}.hero{min-height:690px;position:relative;isolation:isolate;display:flex;align-items:center;padding:70px 7%;overflow:hidden;background:#281b14 url('data:image/jpeg;base64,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') center 48%/cover no-repeat;perspective:1400px}.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(28,18,13,.91) 0%,rgba(35,23,16,.72) 42%,rgba(35,23,16,.08) 100%)}.hero:after{content:'';position:absolute;z-index:-1;width:480px;height:480px;right:7%;top:12%;border:1px solid #e6c58b55;border-radius:50%;box-shadow:0 0 0 28px #e6c58b0b,0 0 0 58px #e6c58b08;pointer-events:none}.eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}h1{font:clamp(52px,6.4vw,86px)/1.03 var(--serif);letter-spacing:-.04em;margin:22px 0}h1 em{color:var(--gold);font-weight:400}.copy{max-width:560px;position:relative;z-index:1;padding:44px 48px;background:linear-gradient(135deg,rgba(255,250,241,.16),rgba(255,250,241,.055));border:1px solid rgba(255,239,214,.28);border-radius:4px;backdrop-filter:blur(13px);box-shadow:24px 32px 80px #10090666,inset 1px 1px 0 #ffffff35;transform:rotateY(5deg) rotateX(1deg);transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s}.copy:hover{transform:rotateY(0) rotateX(0) translateY(-5px);box-shadow:28px 38px 90px #10090688,inset 1px 1px 0 #ffffff45}.copy h1{color:#fff8ed;text-shadow:0 8px 28px #140b08a6}.copy p{color:#f2e6d8}.copy .eyebrow{color:#e4c18b}.copy p,.story p,.pack p{font-size:12px;line-height:2;color:var(--muted)}.btn{display:inline-block;background:var(--ink);color:white;padding:16px 23px;font-size:9px;letter-spacing:.15em;text-transform:uppercase;border:1px solid var(--ink);margin:15px 10px 0 0;transition:.25s}.btn:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-2px)}.btn.alt{background:transparent;color:var(--ink)}.heroimg{display:none}.stamp{display:none}.hero .btn{box-shadow:0 10px 25px #130b0860;transform:translateZ(24px)}.hero .btn.alt{color:#fff8ed;border-color:#fff8ed;background:#2b1c1640}.hero .btn:hover{transform:translateY(-3px) translateZ(28px)}section{padding:95px 8%}.head{text-align:center;max-width:640px;margin:0 auto 45px}.head h2,.story h2,.pack h2{font:clamp(36px,4.5vw,58px)/1.1 var(--serif);margin:14px 0}.head p{font-size:12px;line-height:1.9;color:var(--muted)}.collections{background:var(--paper)}.collectiongrid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.collection{height:420px;position:relative;overflow:hidden}.collection img{width:100%;height:100%;object-fit:cover;transition:.6s}.collection:hover img{transform:scale(1.05)}.overlay{position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#211711b8);color:white;display:flex;flex-direction:column;justify-content:end;padding:23px}.overlay h3{font:28px var(--serif);margin:0 0 7px}.overlay small{font-size:9px;letter-spacing:.16em;text-transform:uppercase}.story,.pack{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.storyimg{height:540px}.storyimg img,.pack img{width:100%;height:100%;object-fit:cover}.signature{font:italic 21px var(--serif);color:var(--gold);margin-top:25px}.products{background:#eee7dd}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.productimg{aspect-ratio:4/5;overflow:hidden;position:relative}.productimg img{width:100%;height:100%;object-fit:cover;transition:.5s}.product:hover img{transform:scale(1.04)}.add{position:absolute;bottom:10px;left:10px;right:10px;background:#fffdf9ed;border:0;padding:13px;font-size:9px;letter-spacing:.14em;text-transform:uppercase}.pinfo{padding:13px 2px}.pinfo h3{font:18px var(--serif);margin:0 0 5px}.pinfo p{font-size:10px;color:var(--muted);margin:0 0 8px}.price{font-size:11px}.benefits{background:var(--ink);color:var(--ivory)}.benefits .head p{color:#c8bdb1}.benefitgrid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ffffff30}.benefit{padding:25px 18px 0 0;border-right:1px solid #ffffff30;margin-right:18px}.benefit:last-child{border:0}.benefit h3{font:21px var(--serif)}.benefit p{font-size:10px;line-height:1.9;color:#c8bdb1}.campaign{min-height:510px;display:grid;place-items:center;text-align:center;color:white;position:relative;background:url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1800&q=85') center/cover}.campaign:before{content:'';position:absolute;inset:0;background:#20171170}.campaigninner{position:relative;max-width:650px;padding:30px}.campaign h2{font:clamp(40px,5vw,65px)/1.08 var(--serif);margin:18px 0}.campaign p{font-size:12px;line-height:1.9}.campaign .btn{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}.pack img{height:440px}.faq{max-width:760px;margin:auto}.faqitem{border-top:1px solid #30251f25}.faqitem:last-child{border-bottom:1px solid #30251f25}.question{width:100%;border:0;background:none;padding:21px 0;text-align:left;display:flex;justify-content:space-between;font:18px var(--serif);color:var(--ink)}.answer{display:none;padding:0 30px 20px 0;color:var(--muted);font-size:11px;line-height:1.9}.faqitem.open .answer{display:block}.social{background:var(--paper);text-align:center;padding:75px 6%}.socialgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:25px}.socialgrid img{width:100%;aspect-ratio:1;object-fit:cover}.handle{font:20px var(--serif);margin-top:12px}.footer{background:#29211d;color:var(--ivory);padding:55px 7% 22px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;padding-bottom:40px}.footer p{font-size:11px;line-height:1.9;color:#bcb0a4;max-width:280px}.footer h4{font-size:9px;letter-spacing:.16em;text-transform:uppercase}.footlinks{display:grid;gap:12px;color:#cfc4b8;font-size:11px}.bottom{border-top:1px solid #ffffff25;padding-top:18px;display:flex;justify-content:space-between;font-size:9px;color:#a99c90}.vaynex{color:#d0b58d}.drawer{display:none;position:fixed;inset:0;background:#160f0d88;z-index:8}.drawer.open{display:block}.panel{position:absolute;right:0;top:0;height:100%;width:min(400px,100%);background:var(--paper);padding:25px;display:flex;flex-direction:column}.panelhead{display:flex;justify-content:space-between;border-bottom:1px solid #ddd;padding-bottom:15px}.panelhead h3{font:25px var(--serif);margin:0}.panelhead button{border:0;background:none;font-size:24px}.items{flex:1;padding:15px 0;overflow:auto}.item{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #ddd;font-size:11px}.total{border-top:1px solid #ddd;padding-top:17px;font-size:13px}.total p{font-size:10px;color:var(--muted);line-height:1.7}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,15px);opacity:0;background:var(--ink);color:white;padding:12px 20px;font-size:11px;transition:.2s;z-index:9}.toast.show{opacity:1;transform:translate(-50%,0)}.concept{text-align:center;padding:12px;background:#eee7dd;color:#766b60;font-size:9px;letter-spacing:.07em}@media(max-width:760px){.nav{height:65px;padding:0 5%}.links{display:none}.logo{font-size:23px}.hero{display:flex;min-height:660px;align-items:center;padding:50px 6%;background-position:58% center}.hero:before{background:linear-gradient(90deg,rgba(28,18,13,.88),rgba(35,23,16,.38))}.hero:after{width:280px;height:280px;right:-90px;top:12%}.copy{padding:30px 24px;transform:none}.copy:hover{transform:translateY(-3px)}.heroimg{display:none}section{padding:72px 6%}.collectiongrid{grid-template-columns:1fr}.collection{height:390px}.story,.pack{grid-template-columns:1fr;gap:30px}.storyimg{height:410px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.benefitgrid{grid-template-columns:1fr 1fr}.benefit{padding:20px 10px 10px 0;margin-right:10px}.pack img{height:370px}.socialgrid{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr 1fr}.footgrid>div:first-child{grid-column:1/-1}.bottom{flex-direction:column;gap:10px}}
-
-/* Clean editorial hero: flat typography, crisp image panel */
-.hero{min-height:660px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:4%;padding:56px 6%;overflow:hidden;background:var(--ivory);perspective:none}
-.hero:before,.hero:after{display:none}
-.copy{max-width:620px;padding:18px 0;background:none;border:0;border-radius:0;backdrop-filter:none;box-shadow:none;transform:none;transform-style:flat;transition:none}
-.copy:hover{transform:none;box-shadow:none}
-.copy h1{color:var(--ink);text-shadow:none}
-.copy p{color:var(--muted)}
-.copy .eyebrow{color:var(--gold)}
-.hero .btn{box-shadow:none;transform:none}
-.hero .btn:hover{transform:translateY(-2px)}
-.hero .btn.alt{color:var(--ink);border-color:var(--ink);background:transparent}
-.heroimg{display:block;position:relative;width:100%;height:auto;aspect-ratio:1.46;overflow:hidden;border-radius:2px;box-shadow:0 18px 48px rgba(48,37,31,.12)}
-.heroimg .atlas-image{width:100%;height:100%;min-height:0;background-size:300% 200%;background-position:0 0;filter:none}
-.stamp{display:block;position:absolute;left:22px;bottom:20px;padding:14px 18px;background:var(--paper);color:var(--ink);font:italic 16px var(--serif);box-shadow:0 8px 24px #30251f18}
-@media(max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding:42px 6%;min-height:0}.heroimg{aspect-ratio:1.25;order:2}.copy{padding:0}.copy h1{font-size:clamp(48px,13vw,76px)}}
-
-/* Correct source-image crop geometry. The original artwork is an irregular collage,
-   not a uniform 3x2 sprite; each tile gets its own crop scale and focal position. */
-.atlas-image{background-repeat:no-repeat;background-size:100% 221.33%;background-position:0 0;filter:none!important;image-rendering:auto;transform:none;backface-visibility:visible}
-.atlas-5{background-size:100% 221.33%;background-position:0 0}
-.atlas-0{background-size:297.67% 446.51%;background-position:0 58.72%}
-.atlas-1{background-size:307.23% 446.51%;background-position:50.29% 58.72%}
-.atlas-2{background-size:302.96% 446.51%;background-position:100% 58.72%}
-.atlas-3{background-size:196.17% 315.81%;background-position:0 100%}
-.atlas-4{background-size:206.04% 315.81%;background-position:100% 100%}
-.productimg:hover .atlas-image,.collection:hover .atlas-image,.story:hover .atlas-image{transform:none;filter:none!important}
-
-/* AURELLE reference-led homepage refresh */
-.bar{height:28px;padding:8px 12px;font-size:9px;letter-spacing:.12em;background:#2b1b14;color:#f7eee2}
-.nav{position:absolute;top:28px;left:0;right:0;height:74px;padding:0 5.2%;color:#fff8ed;background:linear-gradient(180deg,rgba(29,18,13,.48),transparent);backdrop-filter:none;border:0}
-.nav .logo{color:#fff8ed}.links a{color:#fff8ed}.bag{color:#fff8ed}
-.hero{height:540px;min-height:540px;padding:120px 8% 75px;display:flex;align-items:center;background-color:#2c1c14;background-image:linear-gradient(90deg,rgba(34,21,14,.78) 0%,rgba(34,21,14,.52) 35%,rgba(34,21,14,.06) 78%),url('/jewellery-demo/assets/aurelle-hero.webp');background-position:center 43%;background-size:cover;background-repeat:no-repeat;perspective:none}
-.hero:before{display:none}.hero:after{display:none}
-.copy{max-width:500px;padding:0;background:none;border:0;border-radius:0;backdrop-filter:none;box-shadow:none;transform:none;transform-style:flat;transition:none}
-.copy:hover{transform:none;box-shadow:none}
-.copy .eyebrow{color:#e4c18b}.copy h1{max-width:480px;color:#fff8ed;font-size:clamp(46px,5vw,68px);line-height:1.02;text-shadow:none;letter-spacing:-.035em}
-.copy h1 em{color:#fff8ed}.copy p{max-width:420px;color:#f1e7db;font-size:14px;line-height:1.7}
-.hero .btn{background:#f5eee4;color:#30251f;border-color:#f5eee4;box-shadow:none;transform:none;padding:15px 20px;font-size:10px;letter-spacing:.02em;text-transform:none}
-.hero .btn.alt{background:transparent;color:#fff8ed;border-color:#fff8ed}
-.hero .btn:hover{transform:translateY(-2px);background:#dfc9aa;border-color:#dfc9aa;color:#30251f}
-.heroimg,.stamp{display:none}
-.homebenefits{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;padding:18px 6%;background:#f3eade;border-bottom:1px solid #30251f10}
-.homebenefit{display:flex;align-items:center;justify-content:center;gap:14px;padding:7px 12px;border-right:1px solid #30251f25}
-.homebenefit:last-child{border:0}.homebenefit .symbol{font:30px var(--serif);color:#684a36}
-.homebenefit strong{display:block;font:15px var(--serif);margin-bottom:3px}.homebenefit small{font-size:10px;color:var(--muted)}
-.collections{padding:36px 4.2% 58px;background:#fffaf3}
-.collections .head{margin-bottom:25px}.collections .head h2{font-size:clamp(32px,3.4vw,43px);margin:8px 0}
-.collectiongrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.collection{height:auto;aspect-ratio:1.08;display:flex;flex-direction:column;overflow:hidden;background:#eee4d8}
-.collection .atlas-image{height:calc(100% - 38px);min-height:0;flex:1;border-radius:0;background-size:300% 200%;filter:none;transform:none}
-.collection:hover .atlas-image{transform:scale(1.025);filter:none}
-.collection .overlay{position:static;inset:auto;background:#fffaf3;color:var(--ink);padding:9px 12px;min-height:38px;display:flex;flex-direction:row;align-items:center;justify-content:space-between}
-.collection .overlay h3{font:15px var(--sans);margin:0}.collection .overlay small{display:none}
-.atlas-0{background-position:0% 0%}.atlas-1{background-position:50% 0%}.atlas-2{background-position:100% 0%}.atlas-3{background-position:0% 100%}.atlas-4{background-position:50% 100%}.atlas-5{background-position:100% 100%}
-@media(max-width:760px){
-.nav{height:66px;padding:0 5%;top:28px}.links{gap:12px;font-size:8px}.links a:nth-child(3),.links a:nth-child(4){display:none}.logo{font-size:22px}
-.hero{height:560px;min-height:560px;padding:110px 7% 48px;background-position:58% center}
-.hero:before{display:block;content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(34,21,14,.76),rgba(34,21,14,.18));z-index:-1}
-.copy h1{font-size:clamp(44px,11vw,62px)}.copy p{font-size:12px;max-width:300px}
-.homebenefits{grid-template-columns:repeat(2,1fr);padding:12px 3%;gap:4px}.homebenefit{justify-content:flex-start;border:0;padding:9px 6px}.homebenefit .symbol{font-size:23px}.homebenefit strong{font-size:12px}.homebenefit small{font-size:9px}
-.collections{padding:32px 5% 45px}.collectiongrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.collection{aspect-ratio:1/1.12}.collection .overlay h3{font-size:12px}
-}
-
-/* Image fallback + unique editorial photographs */
-.hero{background-image:linear-gradient(90deg,rgba(34,21,14,.82) 0%,rgba(34,21,14,.58) 38%,rgba(34,21,14,.05) 82%),url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=2200&q=90')!important;background-position:center 42%!important;background-size:cover!important}
-.atlas-image{background-image:none!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
-.atlas-0{background-image:url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85')!important}
-.atlas-1{background-image:url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=85')!important}
-.atlas-2{background-image:url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=85')!important}
-.atlas-3{background-image:url('https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1000&q=85')!important}
-.atlas-4{background-image:url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85')!important}
-.atlas-5{background-image:url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=85')!important}
-
-/* AURELLE story section — full-bleed editorial background */
-.story{
-  position:relative;
-  display:flex;
-  align-items:center;
-  min-height:590px;
-  padding:100px 8%;
-  grid-template-columns:none;
-  gap:0;
-  color:#fff8ef;
-  background-color:#2c1b13;
-  background-image:linear-gradient(90deg,rgba(35,20,13,.88) 0%,rgba(35,20,13,.72) 39%,rgba(35,20,13,.18) 100%),url('https://images.unsplash.com/photo-1790862303823-45f6ecde1672?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=88&w=2400');
-  background-position:center 42%;
-  background-size:cover;
-  background-repeat:no-repeat;
-}
-.storyimg{display:none!important}
-.story>div:not(.storyimg){position:relative;z-index:1;max-width:590px}
-.story .eyebrow{color:#e3c18c}
-.story h2{color:#fff8ef;font-size:clamp(42px,5vw,64px);max-width:570px}
-.story p{color:#f1e5d7;max-width:560px;font-size:13px;line-height:1.95}
-.story .signature{color:#e2bd80}
-@media(max-width:760px){
- .story{min-height:620px;padding:85px 7%;background-position:62% center}
- .story:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(35,20,13,.88),rgba(35,20,13,.44));}
- .story>div:not(.storyimg){max-width:100%}
- .story h2{font-size:42px}
- .story p{font-size:12px}
-}
-
-/* Distinct product photography for every product card */
-#products .product:nth-child(1) .atlas-image{
- background-image:url('https://theperfecthoop.ca/cdn/shop/products/68_2048x2048.jpg?v=1677720331');
- background-size:cover;background-position:center;
-}
-#products .product:nth-child(2) .atlas-image{
- background-image:url('https://images.hawkingjewellery.com/items/2605020010.png?format=auto&quality=85&width=1200');
- background-size:cover;background-position:center;
-}
-#products .product:nth-child(3) .atlas-image{
- background-image:url('https://marrymeantwerp.com/cdn/shop/collections/category-bracelet.jpg?v=1773065533&width=1200');
- background-size:cover;background-position:center;
-}
-#products .product:nth-child(4) .atlas-image{
- background-image:url('https://www.linjer.co/cdn/shop/products/diamond-solitaire-ring-14k-still-1-square_1296x.jpg?v=1648462334');
- background-size:cover;background-position:center;
-}
-#products .productimg{background:#e8ded1;overflow:hidden}
-#products .atlas-image{min-height:0}
-
-/* Fixed announcement + navigation; responsive refinements */
-.bar{position:fixed!important;top:0;left:0;right:0;width:100%;z-index:20;height:28px;display:flex;align-items:center;justify-content:center}
-.nav{position:fixed!important;top:28px!important;left:0;right:0;width:100%;height:74px;z-index:19}
-body{padding-top:0}
-@media(max-width:760px){
-  .bar{height:25px;padding:5px 8px;font-size:8px;letter-spacing:.09em}
-  .nav{top:25px!important;height:62px;padding:0 4%;gap:8px}
-  .logo{font-size:19px;letter-spacing:.13em;white-space:nowrap}
-  .links{gap:10px;font-size:7px;letter-spacing:.08em;justify-content:center}
-  .links a:nth-child(3),.links a:nth-child(4){display:none}
-  .bag{font-size:8px;white-space:nowrap;letter-spacing:0}
-  .hero{height:min(690px,calc(100svh - 25px));min-height:570px;padding:112px 6% 48px;background-position:60% center}
-  .copy{max-width:100%;width:100%}
-  .copy h1{font-size:clamp(42px,10.8vw,58px);line-height:1.04;max-width:100%;overflow-wrap:normal}
-  .copy p{font-size:13px;line-height:1.65;max-width:320px}
-  .hero .btn{padding:13px 15px;font-size:9px}
-  .homebenefits{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 4%;gap:6px}
-  .homebenefit{justify-content:flex-start;padding:10px 4px;gap:9px;min-width:0}
-  .homebenefit strong{font-size:12px}.homebenefit small{font-size:9px}
-  .collections{padding:30px 4% 42px}
-  .collectiongrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .collection{aspect-ratio: .82;min-width:0}
-  .collection .overlay{padding:9px 8px;gap:4px}
-  .collection .overlay h3{font-size:11px;line-height:1.25}
-  #products{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
-  #products .product{min-width:0}
-  #products .productimg{aspect-ratio:1/1.12}
-  #products .productimg .atlas-image{height:100%;min-height:0}
-  #products .add{font-size:8px;padding:11px 5px}
-  #products .pinfo h3{font-size:14px;line-height:1.3}
-  #products .pinfo p{font-size:10px}
-  .story{min-height:590px;padding:88px 7%;background-position:60% center}
-  .story h2{font-size:clamp(36px,9vw,46px);line-height:1.08}
-  .story p{font-size:12px;line-height:1.75}
-  .pack{grid-template-columns:1fr;gap:24px;padding:45px 6%}
-  .pack>.atlas-image{min-height:280px}
-  .faq{padding-left:6%;padding-right:6%}
-  .socialgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-  .socialgrid .atlas-image{aspect-ratio:1/1;min-height:0}
-  .footgrid{grid-template-columns:1fr;gap:25px}
-  .bottom{flex-direction:column;gap:10px;text-align:center}
-  .campaigninner{padding:55px 7%}
-  .campaign h2{font-size:clamp(34px,9vw,44px)}
-}
-@media(max-width:390px){
-  .logo{font-size:17px}
-  .links{gap:7px;font-size:6.5px}
-  .bag{font-size:7px}
-  .hero{padding-left:5%;padding-right:5%}
-  .copy h1{font-size:40px}
-  .hero .btn{padding:12px 10px}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
-}
-
-/* AURELLE motion system: restrained editorial transitions */
-@keyframes aurelleRise{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
-@keyframes aurelleFade{from{opacity:0}to{opacity:1}}
-@keyframes aurelleHeroDrift{from{transform:scale(1.035)}to{transform:scale(1)}}
-.hero{animation:aurelleFade .9s ease both}
-.hero:before{animation:aurelleHeroDrift 1.8s cubic-bezier(.2,.65,.25,1) both}
-.copy .eyebrow,.copy h1,.copy p,.copy .actions{animation:aurelleRise .85s cubic-bezier(.2,.7,.2,1) both}
-.copy h1{animation-delay:.12s}.copy p{animation-delay:.24s}.copy .actions{animation-delay:.34s}
-.nav,.bar{transition:background-color .3s ease,box-shadow .3s ease}
-.nav{box-shadow:0 5px 24px #21170d08}
-.links a{position:relative}
-.links a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:currentColor;transition:right .28s ease}
-.links a:hover:after{right:0}
-.btn,.add,.bag{transition:transform .25s ease,background-color .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease}
-.btn:hover,.add:hover{transform:translateY(-2px);box-shadow:0 9px 22px #2c20151c}
-.collection,.product{transition:transform .4s cubic-bezier(.2,.7,.2,1),opacity .5s ease,box-shadow .4s ease}
-.collection:hover,.product:hover{transform:translateY(-5px)}
-.productimg{overflow:hidden}
-.productimg .atlas-image{transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .5s ease}
-.productimg:hover .atlas-image{transform:scale(1.055);filter:saturate(1.1)}
-.story .atlas-image{transition:transform 1s ease,filter .8s ease}
-.question{transition:color .25s ease}
-.question:hover{color:var(--gold)}
-.drawer .panel{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
-.reveal{opacity:0;transform:translate3d(0,24px,0);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
-.reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
-.reveal-stagger>*{opacity:0;transform:translate3d(0,18px,0);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
-.reveal-stagger.is-visible>*{opacity:1;transform:translate3d(0,0,0)}
-.reveal-stagger.is-visible>*:nth-child(2){transition-delay:.08s}
-.reveal-stagger.is-visible>*:nth-child(3){transition-delay:.16s}
-.reveal-stagger.is-visible>*:nth-child(4){transition-delay:.24s}
-@media(hover:hover){.collection:hover .overlay h3{color:var(--gold)}}
-@media(prefers-reduced-motion:reduce){
- .hero,.hero:before,.copy .eyebrow,.copy h1,.copy p,.copy .actions{animation:none!important}
- .reveal,.reveal-stagger>*,.collection,.product,.atlas-image,.btn,.add{transition:none!important}
- .reveal,.reveal-stagger>*,.reveal.is-visible,.reveal-stagger.is-visible>*{opacity:1!important;transform:none!important}
-}
-
-/* FINAL CLIENT PALETTE — MOONVEIL / TALON / GILD / OBSIDIAN */
-:root{
- --ivory:#DAD6CF;--paper:#E8E4DD;--gold:#A88545;--ink:#1A1713;--muted:#837E78;
- --moonveil:#DAD6CF;--talon:#837E78;--gild:#A88545;--obsidian:#1A1713;
-}
-html,body{background:#DAD6CF!important;color:#1A1713!important}
-.bar{background:#1A1713!important;color:#DAD6CF!important}
-.nav,.nav.scrolled{background:rgba(218,214,207,.97)!important;color:#1A1713!important;border-color:#837E7844!important;box-shadow:0 6px 24px #1A17130D!important}
-.nav .logo,.links a,.bag{color:#1A1713!important}
-.hero{background-color:#837E78!important;background-image:linear-gradient(90deg,rgba(26,23,19,.82) 0%,rgba(26,23,19,.56) 42%,rgba(26,23,19,.08) 100%),url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=2200&q=90')!important;background-size:cover!important;background-position:center 42%!important;color:#DAD6CF!important}
-.hero:before{display:none!important}
-.hero .copy{background:rgba(26,23,19,.18)!important;border-color:rgba(218,214,207,.28)!important}
-.hero .copy h1,.hero .copy p,.hero .eyebrow{color:#DAD6CF!important;text-shadow:0 1px 12px rgba(0,0,0,.18)!important}
-.copy h1 em,.eyebrow,.signature,.story em,.campaign em{color:#A88545!important}
-.copy p,.head p,.story p,.pack p{color:#837E78!important}
-.hero .copy p{color:#E8E4DD!important}
-.btn,.btn.primary,.hero .btn:first-child{background:#A88545!important;border-color:#A88545!important;color:#fff!important}
-.btn:hover,.add:hover{background:#837E78!important;border-color:#837E78!important;color:#fff!important}
-.btn.alt,.btn.secondary,.hero .btn:last-child{background:transparent!important;color:#DAD6CF!important;border-color:#DAD6CF!important}
-.homebenefits,.benefits{background:#E8E4DD!important;color:#1A1713!important;border-color:#837E7844!important}
-.benefit p,.benefit small{color:#837E78!important}
-.collections,.products,.faq,.social{background:#DAD6CF!important;color:#1A1713!important}
-.collection{background:#E8E4DD!important}
-.collection .overlay{background:#E8E4DD!important;color:#1A1713!important}
-#products .productimg{background:#E8E4DD!important}
-.add,.product .add{background:#A88545!important;color:#fff!important;border-color:#A88545!important}
-.story{background-color:#837E78!important;background-image:linear-gradient(90deg,rgba(26,23,19,.84),rgba(26,23,19,.56) 52%,rgba(131,126,120,.16)),url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1800&q=85')!important;background-size:cover!important}
-.story h2,.story p{color:#DAD6CF!important}
-.story .eyebrow,.story .signature{color:#A88545!important}
-.campaign{background-color:#837E78!important}
-.campaign:before{background:linear-gradient(120deg,rgba(26,23,19,.86),rgba(131,126,120,.48))!important}
-.campaign .eyebrow{color:#DAD6CF!important}
-.campaign .btn{background:#A88545!important;border-color:#A88545!important;color:#fff!important}
-.pack{background:#E8E4DD!important}
-.faqitem,.panelhead,.item,.total{border-color:#837E7844!important}
-.question{color:#1A1713!important}
-.question:hover{color:#A88545!important}
-.answer{color:#837E78!important}
-.panel{background:#E8E4DD!important;color:#1A1713!important}
-.toast{background:#1A1713!important;color:#DAD6CF!important}
-.concept{background:#E8E4DD!important;color:#837E78!important}
-.vaynex{color:#A88545!important}
-.stamp{background:#DAD6CF!important;color:#1A1713!important}
-input,textarea,select{border-color:#837E7866!important}
-::selection{background:#A88545!important;color:#fff!important}
-@media(max-width:760px){
- .nav,.nav.scrolled{background:rgba(218,214,207,.98)!important}
- .nav .logo,.links a,.bag{color:#1A1713!important}
- .hero .copy{background:rgba(26,23,19,.28)!important}
- .story{background-position:62% center!important}
-}
-
-/* Client-requested obsidian stone texture replaces plain light backgrounds */
-body{background-color:#DAD6CF!important;background-image:linear-gradient(rgba(218,214,207,.42),rgba(218,214,207,.42)),url('/jewellery-demo/assets/moonveil-stone.webp')!important;background-size:cover!important;background-position:center top!important;background-attachment:fixed!important}
-.collections,.products,#faq,.social,.pack{
- background-color:#DAD6CF!important;
- background-image:linear-gradient(rgba(218,214,207,.42),rgba(218,214,207,.42)),url('/jewellery-demo/assets/moonveil-stone.webp')!important;
- background-size:cover!important;background-position:center center!important;background-attachment:fixed!important
-}
-.collection .overlay{
- background-color:rgba(218,214,207,.78)!important;
- background-image:linear-gradient(rgba(218,214,207,.72),rgba(218,214,207,.72)),url('/jewellery-demo/assets/moonveil-stone.webp')!important;
- background-size:cover!important;background-position:center!important
-}
-@media(max-width:760px){
- body,.collections,.products,#faq,.social,.pack{background-attachment:scroll!important}
-}
-
-/* Make the supplied dark stone texture visibly present across all light sections */
-:root{--stone-texture:url('/jewellery-demo/assets/moonveil-stone.webp')}
-body{background:#DAD6CF var(--stone-texture) center top/cover fixed!important}
-.collections,.products,.benefits,#faq,.faq,.social,.pack,.homebenefits{
- background-color:rgba(218,214,207,.16)!important;
- background-image:linear-gradient(rgba(218,214,207,.12),rgba(218,214,207,.12)),var(--stone-texture)!important;
- background-size:cover!important;background-position:center!important;background-attachment:fixed!important
-}
-.homebenefits,.benefits{background-color:rgba(218,214,207,.14)!important}
-.collection .overlay{background:linear-gradient(0deg,rgba(26,23,19,.70),rgba(26,23,19,.02))!important}
-#faq .faqitem{background:rgba(218,214,207,.34)!important}
-.pack{background-image:linear-gradient(rgba(218,214,207,.10),rgba(218,214,207,.10)),var(--stone-texture)!important}
-@media(max-width:760px){
- body,.collections,.products,.benefits,#faq,.faq,.social,.pack,.homebenefits{background-attachment:scroll!important}
-}
-
-/* One continuous obsidian texture behind the complete page */
-html,body{min-height:100%;background-color:#837E78!important}
-body{
- background-image:linear-gradient(rgba(26,23,19,.18),rgba(26,23,19,.18)),url('/jewellery-demo/assets/moonveil-stone.webp')!important;
- background-repeat:repeat-y!important;background-size:100% auto!important;
- background-position:center top!important;background-attachment:fixed!important
-}
-main{background:transparent!important}
-.collections,.products,.benefits,#faq,.social,.pack,.homebenefits{
- background:transparent!important;
- background-color:transparent!important;
- background-image:none!important
-}
-.products .head,.collections .head,#faq .head,.social .eyebrow,.social .handle{
- background:transparent!important
-}
-#products{background:transparent!important}
-@media(max-width:760px){
- body{background-attachment:scroll!important;background-size:auto 100vh!important}
-}
-
-/* Final stone texture treatment — exact client image, visible at full contrast */
-html,body{background-color:#1A1713!important}
-body{
- background-image:linear-gradient(rgba(26,23,19,.06),rgba(26,23,19,.06)),url('/jewellery-demo/assets/moonveil-stone.webp')!important;
- background-repeat:repeat-y!important;background-size:100% auto!important;background-position:center top!important;background-attachment:fixed!important
-}
-main,main>section,.collections,.products,.benefits,.homebenefits,#faq,.faq,.social,.pack,#edit{
- background-color:transparent!important;background-image:none!important
-}
-.collections .head h2,.products .head h2,#faq .head h2,.social .head h2,.products h3,.products .pinfo h3,.products .pinfo .price{
- color:#DAD6CF!important
-}
-.collections .head p,.products .head p,#faq .head p,.products .pinfo p,.social p{
- color:#DAD6CF!important;opacity:.82
-}
-.collection{background:rgba(26,23,19,.18)!important}
-.collection .overlay{background:linear-gradient(0deg,rgba(26,23,19,.84),rgba(26,23,19,.08))!important;color:#DAD6CF!important}
-#products .productimg{background:transparent!important}
-#products .pinfo{background:transparent!important}
-#faq .faqitem,.faq .faqitem{background:rgba(218,214,207,.09)!important;border-color:rgba(218,214,207,.22)!important}
-#faq .question,#faq .answer,.faq .question,.faq .answer{color:#DAD6CF!important}
-.social .handle,.social .eyebrow{color:#DAD6CF!important}
-.pack{background-color:transparent!important}
-.pack h2,.pack p{color:#DAD6CF!important}
-@media(max-width:760px){body{background-attachment:scroll!important;background-size:auto 100vh!important}}
-</style></head><body><div class="bar">A considered little luxury · made for every day</div><nav class="nav"><a class="logo" href="#home">AURELLE</a><div class="links"><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#edit">The edit</a><a href="#faq">FAQ</a></div><button class="bag" id="open">YOUR BAG (<span id="count">0</span>)</button></nav><main id="home"><div class="hero"><div class="copy"><div class="eyebrow">A new point of view on everyday jewellery</div><h1>Jewellery that <em>feels like you.</em></h1><p>Thoughtfully chosen pieces. Effortless elegance. A little luxury in every day.</p><a class="btn" href="#edit">Explore the collection</a><a class="btn alt" href="#story">Discover our story</a></div><div class="heroimg"><div class="atlas-image atlas-5" role="img" aria-label="Layered gold necklace editorial"></div><div class="stamp">A little something, just for you.</div></div></div><div class="homebenefits"><div class="homebenefit"><span class="symbol">✧</span><div><strong>Everyday Elegance</strong><small>Designed for real life</small></div></div><div class="homebenefit"><span class="symbol">◇</span><div><strong>Accessible Luxury</strong><small>Premium feel, mindful pricing</small></div></div><div class="homebenefit"><span class="symbol">♧</span><div><strong>Thoughtful Gifting</strong><small>For the moments that matter</small></div></div><div class="homebenefit"><span class="symbol">♡</span><div><strong>A Brand With Identity</strong><small>More than just jewellery</small></div></div></div><section class="collections" id="collections"><div class="head"><div class="eyebrow">Find your feeling</div><h2>Pieces for every version of you.</h2><p>From quiet everyday favourites to the pieces that turn a moment into a memory.</p></div><div class="collectiongrid"><a class="collection" href="#edit"><div class="atlas-image atlas-0" role="img" aria-label="Gold jewellery"></div><div class="overlay"><h3>The Everyday Edit</h3><small>Pieces you'll reach for, always ↗</small></div></a><a class="collection" href="#edit"><div class="atlas-image atlas-1" role="img" aria-label="Minimal gold jewellery"></div><div class="overlay"><h3>Golden Essentials</h3><small>Understated, unforgettable ↗</small></div></a><a class="collection" href="#edit"><div class="atlas-image atlas-2" role="img" aria-label="Statement ring"></div><div class="overlay"><h3>Minimal Statements</h3><small>A detail that says it all ↗</small></div></a><a class="collection" href="#edit"><div class="atlas-image atlas-3" role="img" aria-label="AURELLE gift packaging"></div><div class="overlay"><h3>Gifts That Stay</h3><small>Made to be remembered ↗</small></div></a></div></section><section class="story" id="story"><div class="storyimg"><div class="atlas-image atlas-4" role="img" aria-label="Layered necklace"></div></div><div><div class="eyebrow">THE AURELLE POINT OF VIEW</div><h2>More than something you wear.</h2><p>We believe jewellery should feel like a natural part of you. A familiar necklace on a new day. The earrings you never leave behind. A small detail that makes an ordinary moment feel entirely your own.</p><p>Aurelle is imagined for the ones who find beauty in the everyday — bringing together thoughtful design, a considered experience and a little everyday luxury.</p><div class="signature">Made for your every day.</div></div></section><section class="products" id="edit"><div class="head"><div class="eyebrow">A few things to fall for</div><h2>The pieces we're drawn to.</h2><p>A considered edit of everyday favourites. Your signature might be waiting here.</p></div><div class="grid" id="products"></div></section><section class="benefits"><div class="head"><div class="eyebrow">THE LITTLE THINGS MATTER</div><h2>Luxury is a feeling, not a price tag.</h2><p>We want the experience to feel special from the first hello to the moment you open your box.</p></div><div class="benefitgrid"><div class="benefit"><div class="eyebrow">01 /</div><h3>Everyday elegance</h3><p>Versatile pieces for a regular Tuesday or a special evening.</p></div><div class="benefit"><div class="eyebrow">02 /</div><h3>Accessible luxury</h3><p>An elevated aesthetic designed to feel within reach.</p></div><div class="benefit"><div class="eyebrow">03 /</div><h3>Chosen with care</h3><p>A collection with a point of view, not an endless scroll of the same.</p></div><div class="benefit"><div class="eyebrow">04 /</div><h3>A personal touch</h3><p>Little details that make discovering and gifting feel memorable.</p></div></div></section><section class="campaign"><div class="campaigninner"><div class="eyebrow" style="color:#ead4b3">A NOTE TO SELF</div><h2>Your everyday deserves a little extraordinary.</h2><p>Wear what makes you feel like you. Keep the pieces that become part of your story.</p><a class="btn" href="#edit">Find your everyday piece</a></div></section><section class="pack"><div class="atlas-image atlas-3" role="img" aria-label="Jewellery gift packaging"></div><div><div class="eyebrow">THE UNBOXING IS PART OF IT</div><h2>A little moment, beautifully wrapped.</h2><p>Because the way something arrives should feel just as considered as the piece inside. Imagine thoughtful packaging, a personal note and the kind of details that make a gift feel like it was chosen just for you.</p><a class="btn alt" href="#faq">A few things to know</a></div></section><section id="faq"><div class="head"><div class="eyebrow">A FEW THINGS YOU MIGHT WONDER</div><h2>Good to know.</h2></div><div class="faq"><div class="faqitem"><button class="question">What materials are your pieces made from? <span>+</span></button><div class="answer">Final material and care details will be shared on each product page once the collection is confirmed. We believe in being clear about what you're buying.</div></div><div class="faqitem"><button class="question">Do you offer gifting? <span>+</span></button><div class="answer">Gift-ready packaging is part of this concept. Final packaging and personalisation options will be announced at launch.</div></div><div class="faqitem"><button class="question">When will the collection launch? <span>+</span></button><div class="answer">We're putting the finishing touches on our first edit. Follow along for launch updates and first looks.</div></div><div class="faqitem"><button class="question">How do I place an order? <span>+</span></button><div class="answer">This preview shows the intended shopping experience. Ordering, payment, shipping and returns will be configured once the brand is ready to launch.</div></div></div></section><section class="social"><div class="eyebrow">A LITTLE INSPIRATION, DAILY</div><div class="handle">@aurelle.studio</div><div class="socialgrid"><div class="atlas-image atlas-5" role="img" aria-label="Jewellery inspiration"></div><div class="atlas-image atlas-0" role="img" aria-label="Gold earrings"></div><div class="atlas-image atlas-1" role="img" aria-label="Jewellery styling"></div><div class="atlas-image atlas-2" role="img" aria-label="Gold ring"></div></div></section></main><footer class="footer"><div class="footgrid"><div><a class="logo" href="#home">AURELLE</a><p>Everyday, made extraordinary. A considered approach to jewellery, personal style and the little details that make a day feel special.</p></div><div><h4>Explore</h4><div class="footlinks"><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#edit">The edit</a><a href="#faq">FAQs</a></div></div><div><h4>Connect</h4><div class="footlinks"><a href="mailto:hello@aurelle.example">Email us</a><a href="#home">Instagram concept</a></div></div></div><div class="bottom"><span>© 2026 AURELLE · CONCEPT PREVIEW</span><span>Thoughtfully imagined by <b class="vaynex">VAYNEX® DIGITAL STUDIO</b></span></div></footer><div class="drawer" id="drawer"><div class="panel"><div class="panelhead"><h3>Your bag</h3><button id="close">×</button></div><div class="items" id="items">Your bag is waiting for a little something.</div><div class="total">Subtotal <b id="subtotal">₹0</b><p>This is a concept preview. Checkout and payments are not enabled.</p><button class="btn" id="continue">Continue exploring</button></div></div></div><div class="toast" id="toast">Added to your bag</div><div class="concept">Independent concept preview by VAYNEX · AURELLE is fictional; product imagery and pricing are illustrative.</div><script>
-const data=[['Solé Minimal Hoops','A little shine, every day.',899,0],['Aurelle Signature Chain','The layer you’ll live in.',1299,1],['Luna Everyday Bracelet','Quietly catches the light.',799,2],['The Muse Ring','A detail all your own.',1099,4]];let bag=[];const money=n=>'₹'+n.toLocaleString('en-IN');document.getElementById('products').innerHTML=data.map((p,i)=>'<article class="product"><div class="productimg"><div class="atlas-image atlas-'+p[3]+'" role="img" aria-label="'+p[0]+'"></div><button class="add" data-add="'+i+'">Add to bag</button></div><div class="pinfo"><h3>'+p[0]+'</h3><p>'+p[1]+'</p><span class="price">'+money(p[2])+'</span></div></article>').join('');function render(){document.getElementById('count').textContent=bag.reduce((s,x)=>s+x.qty,0);document.getElementById('items').innerHTML=bag.length?bag.map((x,i)=>'<div class="item"><span>'+x.name+' × '+x.qty+'</span><b>'+money(x.price*x.qty)+'</b><button data-remove="'+i+'">Remove</button></div>').join(''):'Your bag is waiting for a little something.';document.getElementById('subtotal').textContent=money(bag.reduce((s,x)=>s+x.price*x.qty,0))}document.addEventListener('click',e=>{if(e.target.dataset.add!==undefined){let p=data[+e.target.dataset.add],x=bag.find(y=>y.name===p[0]);x?x.qty++:bag.push({name:p[0],price:p[2],qty:1});render();let t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1400)}if(e.target.dataset.remove!==undefined){bag.splice(+e.target.dataset.remove,1);render()}if(e.target.classList.contains('question'))e.target.parentElement.classList.toggle('open')});document.getElementById('open').onclick=()=>document.getElementById('drawer').classList.add('open');document.getElementById('close').onclick=document.getElementById('continue').onclick=()=>document.getElementById('drawer').classList.remove('open');document.getElementById('drawer').onclick=e=>{if(e.target.id==='drawer')e.currentTarget.classList.remove('open')};
-
-/* Scroll-triggered reveals with a graceful fallback */
-(()=>{
- const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- const selectors=['.collections .head','.collectiongrid','.story','.products .head','#products','.benefits','.campaign','.pack','.social','.faq','.footer'];
- const nodes=selectors.flatMap(s=>Array.from(document.querySelectorAll(s)));
- nodes.forEach(el=>{
-   if(el.matches('.collectiongrid,#products')) el.classList.add('reveal-stagger');
-   else el.classList.add('reveal');
- });
- if(reduce||!('IntersectionObserver' in window)){
-   nodes.forEach(el=>el.classList.add('is-visible'));
- }else{
-   const io=new IntersectionObserver(entries=>{
-     entries.forEach(entry=>{
-       if(entry.isIntersecting){entry.target.classList.add('is-visible');io.unobserve(entry.target)}
-     });
-   },{threshold:.12,rootMargin:'0px 0px -45px 0px'});
-   nodes.forEach(el=>io.observe(el));
- }
-})();
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PALMIRA JEWELRY — Quietly unforgettable</title>
+<meta name="description" content="Discover PALMIRA Jewelry: considered pieces, delicate details and modern heirlooms.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--espresso:#352316;--blue:#8fa9cb;--ice:#d4dce9;--beige:#e6dcc9;--ivory:#f2f1e8;--white:#faf9f3;--muted:#766e65;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--espresso);font-family:var(--sans)}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.announcement{height:31px;display:grid;place-items:center;background:var(--espresso);color:var(--ivory);font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+header{height:78px;position:sticky;top:0;z-index:10;background:rgba(242,241,232,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(53,35,22,.1);display:flex;align-items:center;justify-content:space-between;padding:0 6%}
+.brand{font:300 29px/1 var(--sans);letter-spacing:.18em}.brand small{display:block;text-align:center;font:9px var(--sans);letter-spacing:.48em;margin-top:7px}
+nav{display:flex;gap:32px;font-size:10px;letter-spacing:.14em;text-transform:uppercase}nav a{transition:color .2s}nav a:hover{color:#6683a8}
+.header-actions{display:flex;gap:18px;align-items:center}.header-actions button{border:0;background:none;color:var(--espresso);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.hero{min-height:690px;display:grid;grid-template-columns: .86fr 1.14fr;background:var(--ice);overflow:hidden}
+.hero-copy{padding:105px 8vw 80px 11%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.kicker{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:#617d9e}
+h1{font:clamp(54px,6vw,86px)/1.03 var(--serif);font-weight:400;letter-spacing:-.045em;margin:23px 0;color:var(--espresso)}
+.hero-copy p{max-width:390px;color:#5e625f;font-size:12px;line-height:2}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 23px;background:var(--espresso);border:1px solid var(--espresso);color:var(--ivory);font-size:9px;letter-spacing:.16em;text-transform:uppercase;transition:.25s}.btn:hover{background:#617d9e;border-color:#617d9e;transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--espresso)}
+.hero-visual{position:relative;min-height:690px;background:linear-gradient(135deg,rgba(212,220,233,.08),rgba(143,169,203,.08)),url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1800&q=90') center/cover}
+.hero-visual:after{content:'PALMIRA  /  THE BLUE HOUR';position:absolute;right:28px;bottom:25px;color:white;font-size:9px;letter-spacing:.2em;text-shadow:0 1px 8px #352316}
+.hero-note{position:absolute;left:-1px;bottom:54px;background:var(--ivory);padding:19px 24px;font:italic 17px var(--serif);max-width:245px;box-shadow:0 12px 35px #35231618}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--beige);padding:23px 8%;gap:25px}.strip div{text-align:center;font-size:9px;letter-spacing:.16em;text-transform:uppercase}.strip span{display:block;font:italic 16px var(--serif);letter-spacing:0;text-transform:none;margin-top:5px}
+section{padding:100px 7%}.section-head{text-align:center;max-width:600px;margin:0 auto 48px}.section-head h2,.story-copy h2,.campaign h2{font:clamp(36px,4.4vw,58px)/1.1 var(--serif);font-weight:400;margin:15px 0}.section-head p,.story-copy p{font-size:12px;line-height:2;color:var(--muted)}
+.collections{background:var(--ivory)}.collection-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:16px;align-items:stretch}.collection{position:relative;min-height:430px;overflow:hidden;background:var(--ice)}.collection:nth-child(2){margin-top:48px}.collection:nth-child(3){margin-top:95px}.collection img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:transform .8s}.collection:hover img{transform:scale(1.045)}.collection:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(53,35,22,.65))}.collection-label{position:absolute;z-index:1;bottom:23px;left:24px;color:white}.collection-label h3{font:27px var(--serif);margin:0 0 7px}.collection-label span{font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center;background:var(--beige)}.story-image{height:570px;position:relative;background:var(--blue);overflow:hidden}.story-image img{width:100%;height:100%;object-fit:cover}.story-copy{max-width:470px}.story-copy .signature{font:italic 22px var(--serif);color:#607d9e;margin-top:25px}
+.products{background:var(--ice)}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{min-width:0}.product-image{aspect-ratio:4/5;position:relative;overflow:hidden;background:var(--ivory)}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .65s}.product:hover img{transform:scale(1.045)}.add{position:absolute;left:10px;right:10px;bottom:10px;height:43px;border:0;background:rgba(242,241,232,.94);color:var(--espresso);font-size:9px;letter-spacing:.15em;text-transform:uppercase}.product-info{padding:15px 2px}.product-info h3{font:19px var(--serif);margin:0 0 5px}.product-info p{font-size:10px;color:#6e7780;margin:0 0 10px}.price{font-size:11px;letter-spacing:.05em}
+.campaign{min-height:470px;display:grid;place-items:center;text-align:center;background:linear-gradient(rgba(53,35,22,.25),rgba(53,35,22,.3)),url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1800&q=85') center 48%/cover;color:white}.campaign .kicker{color:var(--ice)}.campaign h2{max-width:680px}.campaign p{font-size:12px;line-height:2;max-width:470px;margin:0 auto 20px;color:#f2f1e8}
+.details{background:var(--ivory);display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.details-image{height:440px;overflow:hidden}.details-image img{width:100%;height:100%;object-fit:cover}.details h2{font:clamp(36px,4vw,52px)/1.1 var(--serif);font-weight:400}.details p{font-size:12px;line-height:2;color:var(--muted)}
+.faq{max-width:780px;margin:auto}.faq-item{border-top:1px solid rgba(53,35,22,.2)}.faq-item:last-child{border-bottom:1px solid rgba(53,35,22,.2)}.question{width:100%;padding:22px 0;background:none;border:0;display:flex;justify-content:space-between;text-align:left;color:var(--espresso);font:19px var(--serif)}.answer{display:none;padding:0 35px 20px 0;color:var(--muted);font-size:11px;line-height:1.9}.faq-item.open .answer{display:block}
+footer{background:var(--espresso);color:var(--ivory);padding:65px 7% 25px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;padding-bottom:48px}.footer-brand{font:300 28px var(--sans);letter-spacing:.18em}.footer-brand small{display:block;font:9px var(--sans);letter-spacing:.45em;margin-top:7px}.footer-grid p{max-width:300px;color:#c9c0b6;font-size:11px;line-height:1.9}.footer-grid h4{font-size:9px;letter-spacing:.18em;text-transform:uppercase}.footer-links{display:grid;gap:13px;color:#d5cdc3;font-size:11px}.footer-bottom{border-top:1px solid #ffffff2b;padding-top:18px;display:flex;justify-content:space-between;color:#bfb4a8;font-size:9px}
+.drawer{display:none;position:fixed;inset:0;background:#20160f88;z-index:20}.drawer.open{display:block}.panel{position:absolute;right:0;top:0;height:100%;width:min(410px,100%);background:var(--ivory);padding:26px;display:flex;flex-direction:column}.panel-head{display:flex;justify-content:space-between;border-bottom:1px solid #35231630;padding-bottom:15px}.panel-head h3{font:26px var(--serif);margin:0}.panel-head button{border:0;background:none;font-size:24px;color:var(--espresso)}.bag-items{flex:1;overflow:auto;padding:12px 0}.bag-row{display:flex;justify-content:space-between;gap:10px;padding:15px 0;border-bottom:1px solid #35231620;font-size:11px}.bag-row button{border:0;background:none;color:#7188a4;font-size:10px}.subtotal{border-top:1px solid #35231630;padding-top:17px;font-size:13px}.subtotal p{font-size:10px;line-height:1.8;color:var(--muted)}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,15px);opacity:0;z-index:30;background:var(--espresso);color:var(--ivory);padding:13px 20px;font-size:11px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){header{height:68px;padding:0 5%}.brand{font-size:23px}nav{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:78px 8% 55px}.hero-visual{min-height:430px}.hero-note{left:0;bottom:24px}.strip{padding:20px 5%;gap:10px}.strip div{font-size:8px;line-height:1.5}.strip span{font-size:14px}section{padding:72px 6%}.collection-grid{grid-template-columns:1fr 1fr;gap:10px}.collection{min-height:270px}.collection:first-child{grid-column:1/-1;min-height:360px}.collection:nth-child(2),.collection:nth-child(3){margin-top:0}.collection-label{left:14px;bottom:15px}.collection-label h3{font-size:21px}.story,.details{grid-template-columns:1fr;gap:30px}.story-image{height:410px}.product-grid{grid-template-columns:1fr 1fr;gap:12px}.product-info h3{font-size:16px}.campaign{min-height:420px}.details-image{height:340px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition-duration:.01ms!important}}
+</style></head>
+<body>
+<div class="announcement">A little timelessness, thoughtfully made · Complimentary gift wrap</div>
+<header><a class="brand" href="#home">PALMIRA<small>J E W E L R Y</small></a><nav><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#shop">The edit</a><a href="#journal">Journal</a></nav><div class="header-actions"><button id="openBag">Bag (<span id="count">0</span>)</button></div></header>
+<main id="home">
+<section class="hero"><div class="hero-copy"><div class="kicker">A study in quiet elegance</div><h1>Details that<br><i>stay with you.</i></h1><p>Jewellery for the moments that make you, you. Discover delicate forms, considered finishes and pieces made to become part of your everyday.</p><div class="actions"><a class="btn" href="#shop">Discover the collection</a><a class="btn ghost" href="#story">Our philosophy</a></div></div><div class="hero-visual"><div class="hero-note">“Beauty lives in the details.”</div></div></section>
+<div class="strip"><div>Considered design<span>Less, but meaningful</span></div><div>Everyday heirlooms<span>Made to be kept close</span></div><div>Thoughtful gifting<span>For every kind of moment</span></div></div>
+<section class="collections" id="collections"><div class="section-head"><div class="kicker">Find your signature</div><h2>Made for every version of you.</h2><p>Explore a collection shaped by soft lines, sculptural silhouettes and the quiet confidence of simplicity.</p></div><div class="collection-grid"><a class="collection" href="#shop"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1100&q=85" alt="Sculptural gold jewellery"><div class="collection-label"><h3>The sculptural edit</h3><span>Pieces with presence ↗</span></div></a><a class="collection" href="#shop"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=850&q=85" alt="Delicate jewellery"><div class="collection-label"><h3>Everyday forms</h3><span>Quietly distinctive ↗</span></div></a><a class="collection" href="#shop"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=850&q=85" alt="Fine jewellery ring"><div class="collection-label"><h3>Little treasures</h3><span>Keep close ↗</span></div></a></div></section>
+<section class="story" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1100&q=85" alt="Jewellery details in soft light"></div><div class="story-copy"><div class="kicker">The Palmira point of view</div><h2>Not just worn.<br><i>Made your own.</i></h2><p>We believe the most meaningful pieces are the ones that find their way into your everyday. The necklace you reach for without thinking. The ring that reminds you of a moment. The small detail that feels unmistakably yours.</p><p>PALMIRA celebrates thoughtful design and the beauty of restraint — jewellery that leaves room for your own story.</p><div class="signature">A little piece of you.</div></div></section>
+<section class="products" id="shop"><div class="section-head"><div class="kicker">The Palmira selection</div><h2>Objects of affection.</h2><p>A curated first look at pieces designed to move effortlessly between everyday and occasion.</p></div><div class="product-grid" id="productGrid"></div></section>
+<section class="campaign" id="journal"><div><div class="kicker">A moment to remember</div><h2>Some things become part of your story.</h2><p>Choose the pieces that feel like you. Wear them often. Let them mean something.</p><a class="btn" href="#shop">Find your piece</a></div></section>
+<section class="details"><div class="details-image"><img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1000&q=85" alt="Jewellery presented as a thoughtful gift"></div><div><div class="kicker">The art of giving</div><h2>A beautiful beginning, beautifully wrapped.</h2><p>Whether it is a gift for someone you love or a little something for yourself, the experience should feel considered from the very first moment.</p><a class="btn ghost" href="#faq">A few things to know</a></div></section>
+<section id="faq"><div class="section-head"><div class="kicker">The finer details</div><h2>Good to know.</h2></div><div class="faq"><div class="faq-item"><button class="question">What materials are used? <span>+</span></button><div class="answer">Material specifications will be confirmed on each product page before launch. We believe every piece should be described clearly and honestly.</div></div><div class="faq-item"><button class="question">Do you offer gift packaging? <span>+</span></button><div class="answer">This concept includes a gift-ready experience. Final packaging and personalisation options can be tailored to the brand.</div></div><div class="faq-item"><button class="question">Can I place an order here? <span>+</span></button><div class="answer">This is a visual store concept. Checkout, payment, shipping and returns are not connected in this preview.</div></div><div class="faq-item"><button class="question">How should I care for my jewellery? <span>+</span></button><div class="answer">Care guidance will depend on the confirmed materials and finish of each piece, and will be included with the final product information.</div></div></div></section>
+</main>
+<footer><div class="footer-grid"><div><div class="footer-brand">PALMIRA<small>J E W E L R Y</small></div><p>Considered pieces for the moments that make you. A modern expression of quiet elegance.</p></div><div><h4>Explore</h4><div class="footer-links"><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#shop">The edit</a><a href="#faq">FAQs</a></div></div><div><h4>Connect</h4><div class="footer-links"><a href="mailto:hello@palmira.example">Email us</a><a href="#home">Instagram</a></div></div></div><div class="footer-bottom"><span>© 2026 PALMIRA JEWELRY · CONCEPT PREVIEW</span><span>Crafted by VAYNEX® Digital Studio</span></div></footer>
+<div class="drawer" id="drawer"><div class="panel"><div class="panel-head"><h3>Your bag</h3><button id="closeBag">×</button></div><div class="bag-items" id="bagItems">Your bag is waiting for a little something.</div><div class="subtotal">Subtotal <b id="subtotal">₹0</b><p>This is a concept preview. Checkout and payments are not enabled.</p><button class="btn" id="continue">Continue exploring</button></div></div></div><div class="toast" id="toast">Added to your bag</div>
+<script>
+const products=[['Serein Drop Earrings','A soft glimmer, close to you.',2490,'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85'],['The Stillwater Chain','A delicate layer for every day.',3290,'https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85'],['Forma Cuff','A sculptural touch of simplicity.',2890,'https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=85'],['Solace Ring','A little detail, entirely yours.',2190,'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85']];
+let bag=[];const money=n=>'₹'+n.toLocaleString('en-IN');
+document.getElementById('productGrid').innerHTML=products.map((p,i)=>'<article class="product"><div class="product-image"><img src="'+p[3]+'" alt="'+p[0]+'" loading="lazy"><button class="add" data-add="'+i+'">Add to bag</button></div><div class="product-info"><h3>'+p[0]+'</h3><p>'+p[1]+'</p><span class="price">'+money(p[2])+'</span></div></article>').join('');
+function render(){document.getElementById('count').textContent=bag.reduce((s,x)=>s+x.qty,0);document.getElementById('bagItems').innerHTML=bag.length?bag.map((x,i)=>'<div class="bag-row"><span>'+x.name+' × '+x.qty+'</span><b>'+money(x.price*x.qty)+'</b><button data-remove="'+i+'">Remove</button></div>').join(''):'Your bag is waiting for a little something.';document.getElementById('subtotal').textContent=money(bag.reduce((s,x)=>s+x.price*x.qty,0))}
+document.addEventListener('click',e=>{if(e.target.dataset.add!==undefined){const p=products[+e.target.dataset.add],found=bag.find(x=>x.name===p[0]);found?found.qty++:bag.push({name:p[0],price:p[2],qty:1});render();const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1400)}if(e.target.dataset.remove!==undefined){bag.splice(+e.target.dataset.remove,1);render()}if(e.target.classList.contains('question'))e.target.parentElement.classList.toggle('open')});
+const drawer=document.getElementById('drawer');document.getElementById('openBag').onclick=()=>drawer.classList.add('open');document.getElementById('closeBag').onclick=document.getElementById('continue').onclick=()=>drawer.classList.remove('open');drawer.onclick=e=>{if(e.target===drawer)drawer.classList.remove('open')};
+const nodes=document.querySelectorAll('.section-head,.collection,.story-image,.story-copy,.product,.campaign,.details-image,.details>div,.faq-item,footer');const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});nodes.forEach(n=>{n.classList.add('reveal');io.observe(n)});
 </script></body></html>
