@@ -953,4 +953,11 @@ header.scrolled{background:rgba(11,11,13,.78);border-color:rgba(221,194,145,.16)
 .hero-scroll-stage>.hero:after{opacity:1}
 @media(max-width:680px){.hero-scroll-stage>.services{background:linear-gradient(180deg,transparent,rgba(11,11,13,.48) 100%)}}
 @media(prefers-reduced-motion:reduce),(max-height:620px){.hero-scroll-stage>.services{background:#0B0B0D}}
+</style><style id="uniform-cinematic-dimness">
+/* One continuous scrim across all content, with no per-section brightness resets. */
+.hero-scroll-stage>.content,.hero-scroll-stage>.marquee{background:transparent!important}
+.hero-scroll-stage>.hero:after{background:linear-gradient(90deg,rgba(11,11,13,.94),rgba(11,11,13,.50) 55%,rgba(11,11,13,.12)),linear-gradient(0deg,rgba(11,11,13,.48),transparent 30%)}
+.hero-scroll-stage .orb-stage{opacity:calc(1 - var(--hero-exit)*.65)}
+@media(max-width:680px){.hero-scroll-stage>.hero:after{background:linear-gradient(180deg,rgba(11,11,13,.12),rgba(11,11,13,.72) 65%,#0B0B0D)}}
+@media(prefers-reduced-motion:reduce),(max-height:620px){.hero-scroll-stage>.content,.hero-scroll-stage>.marquee{background:#0B0B0D!important}}
 </style></body></html>
