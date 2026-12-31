@@ -997,4 +997,19 @@ html{ -webkit-text-size-adjust:100%;scroll-padding-top:calc(76px + env(safe-area
 @supports not (height:100svh){.hero-scroll-stage>.hero{height:100vh;min-height:100vh}.hero-service-spacer{height:100vh}}
 @supports not (overflow:clip){.hero-scroll-stage{overflow:visible}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.orb-fallback,.orb-stage,.marquee *{animation:none!important}}
+</style><style id="mobile-hero-contrast-repair">
+@media(max-width:680px){
+header .menu-icon,header .menu.is-open .menu-icon{width:22px;height:2px;border:0!important;border-radius:1px;background:#F5F1E8;transform:none;position:relative}
+header .menu-icon:before,header .menu-icon:after{content:"";position:absolute;left:0;right:0;width:22px;height:2px;border:0!important;background:#F5F1E8;border-radius:1px;transform:none;top:-7px}
+header .menu-icon:after{top:7px}header .menu.is-open .menu-icon{background:transparent}header .menu.is-open .menu-icon:before{top:0;transform:rotate(45deg)}header .menu.is-open .menu-icon:after{top:0;transform:rotate(-45deg)}
+.hero-scroll-stage>.hero .orb-stage{inset:auto -12% 0 auto;width:105%;height:52%;min-height:0;max-height:430px;opacity:calc(.78 - var(--hero-exit)*.43)}
+.hero-scroll-stage>.hero .orb-fallback{width:min(88vw,360px);max-width:100%;aspect-ratio:1;height:auto;filter:drop-shadow(0 0 24px rgba(201,166,107,.2))}
+.hero-scroll-stage>.hero:after{background:linear-gradient(180deg,#0B0B0D 0%,rgba(11,11,13,.96) 34%,rgba(11,11,13,.82) 53%,rgba(11,11,13,.18) 80%,rgba(11,11,13,.48) 100%)}
+.hero-scroll-stage>.hero .hero-inner{align-items:start}.hero-scroll-stage .hero-text{position:relative;z-index:3;padding-top:clamp(14px,4svh,32px)}
+.hero-scroll-stage .hero-copy{color:#D6D1C8;font-size:15px;line-height:1.6;max-width:38ch}
+.hero-scroll-stage .hero-actions{gap:10px;margin-top:20px}
+.hero-scroll-stage .hero-actions .btn{background:#C9A66B;color:#0B0B0D;border:1px solid #C9A66B;border-radius:10px;padding:12px 18px;min-height:48px;font-size:14px;box-shadow:none}
+.hero-scroll-stage .hero-actions .consultation-cta,.hero-scroll-stage .hero-actions .underlink{color:#F5F1E8;font-size:14px;min-height:44px;padding:8px 0;margin:0}
+.hero-scroll-stage .hero-meta{display:none}
+}
 </style></body></html>
