@@ -960,4 +960,22 @@ header.scrolled{background:rgba(11,11,13,.78);border-color:rgba(221,194,145,.16)
 .hero-scroll-stage .orb-stage{opacity:calc(1 - var(--hero-exit)*.65)}
 @media(max-width:680px){.hero-scroll-stage>.hero:after{background:linear-gradient(180deg,rgba(11,11,13,.12),rgba(11,11,13,.72) 65%,#0B0B0D)}}
 @media(prefers-reduced-motion:reduce),(max-height:620px){.hero-scroll-stage>.content,.hero-scroll-stage>.marquee{background:#0B0B0D!important}}
+</style><style id="modern-contact-panel">
+#enquiry{padding-block:clamp(72px,10vw,150px)}
+#enquiry .contact-box{border:1px solid rgba(201,166,107,.22);border-radius:32px;background:linear-gradient(125deg,rgba(28,28,33,.88),rgba(11,11,13,.64));backdrop-filter:blur(18px);padding:clamp(24px,5vw,72px);box-shadow:0 24px 80px rgba(0,0,0,.24)}
+#enquiry .contact-grid{gap:clamp(32px,5vw,80px);align-items:center}
+#enquiry h2{font-size:clamp(42px,5.2vw,78px);line-height:1.06;letter-spacing:-.055em}
+#enquiry .contact-copy{color:#b8b5ae;max-width:44ch}
+#enquiry .form{padding:clamp(20px,3vw,36px);border:1px solid rgba(201,166,107,.18);border-radius:24px;background:rgba(11,11,13,.76);gap:18px}
+#enquiry .form:before{content:"START A CONVERSATION";grid-column:1/-1;color:#C9A66B;font-size:11px;letter-spacing:.18em;font-weight:700;margin-bottom:5px}
+#enquiry .field label{color:#d0cbc1;font-size:11px;letter-spacing:.06em}
+#enquiry .field :is(input,select,textarea){background:#1C1C21;color:#F5F1E8;border:1px solid rgba(245,241,232,.13);border-radius:12px;padding:14px 15px;min-height:50px;transition:border-color .2s,box-shadow .2s;color-scheme:dark}
+#enquiry .field :is(input,textarea)::placeholder{color:#969696}
+#enquiry .field :is(input,select,textarea):focus{outline:none;border-color:#C9A66B;box-shadow:0 0 0 3px rgba(201,166,107,.15)}
+#enquiry .field textarea{min-height:110px;resize:vertical}
+#enquiry .form .btn{border-radius:12px;min-height:54px;background:#C9A66B;color:#0B0B0D}
+#enquiry .contact-links a{border-radius:999px;border-color:rgba(201,166,107,.28);padding:12px 20px}
+#enquiry .consultation-inline{color:#F5F1E8;text-align:left}
+#enquiry .form-note{color:#aaa7a0;line-height:1.6}
+@media(max-width:680px){#enquiry .contact-box{border-radius:22px;padding:24px 18px}#enquiry .form{padding:18px;grid-template-columns:1fr}#enquiry .contact-grid{gap:30px}#enquiry h2{font-size:clamp(38px,10vw,58px)}}
 </style></body></html>
