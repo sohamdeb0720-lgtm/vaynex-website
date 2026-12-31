@@ -169,7 +169,7 @@ html,body{background:#08070d!important}
 <script type="module">
 const canvas=document.getElementById('orb');
 try{
- const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
+ const THREE=await import('/assets/vendor/three-0.160.0.js');
  const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});
  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
  renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);
